@@ -1,0 +1,7 @@
+Данный документ описывает базовые сценарии использования API сервис Synerdocs. Данные сценарии предназначены для включения в описание API сервиса с целью предоставления разработчикам интеграционных решений материала для понимания логика работы сервиса и проектирования реализации своих решений.
+
+Примеры запросов и ответов были сгенерированы и получены с помощью [https://www.soapui.org/ SoapUI] и [https://docs.microsoft.com/ru-ru/dotnet/framework/wcf/wcf-test-client-wcftestclient-exe тестовый клиент WCF]. Для разработки примеров использовался стенд [https://testservice.synerdocs.ru/ExchangeService.svc?singlewsdl https://testservice.synerdocs.ru/ExchangeService.svc?singlewsdl], версия сервиса 2.23.2. 
+
+Для генерации КЭП было использовано [https://www.cryptopro.ru/products/other/cryptcp приложение cryptcp].
+
+Для кодирования и декодирования контента в BASE64 использовался ресурс [https://www.base64encode.org/ https://www.base64encode.org/] и [https://www.base64decode.org/ https://www.base64decode.org/].
