@@ -1,0 +1,30 @@
+К формализованным документам относятся документы формат которых утвержден действующим законодательством и поддерживаемыми сервисом стандартами. К таким документам относятся:* УПД:
+** метод генерации УПД:
+*** <span style="color:#343433;">GenerateGeneralTransferSeller – сгенерировать контент титула продавца УПД;</span>
+*** [http://directum.npo-comp.ru/folder.asp?sys=TEHKASNPO&id=1079514 GenerateGeneralTransferBuyer]<span style="color:#343433;"> – сгенерировать контент титула покупателя УПД;</span>
+** метод парсинга УПД:
+*** <span style="color:#343433;">ParseGeneralTransferSeller – получить модель титула продавца УПД из контента;</span>
+*** <span style="color:#343433;">ParseGeneralTransferBuyer - получить модель титула покупателя УПД из контента;</span>
+* <span style="color:#343433;">УКД:</span>
+** метод генерации УКД:
+*** <span style="color:#343433;">GenerateGeneralTransferCorrectionSeller – сгенерировать контент титула продавца УКД;</span>
+*** [http://directum.npo-comp.ru/folder.asp?sys=TEHKASNPO&id=1079515 GenerateGeneralTransferCorrectionBuyer]<span style="color:#343433;"> – сгенерировать контент титула покупателя УКД;</span>
+** метод парсинга УКД:
+*** <span style="color:#343433;">ParseGeneralTransferCorrectionSeller – получить модель титула продавца УКД из контента;</span>
+*** <span style="color:#343433;">ParseGeneralTransferCorrectionBuyer - получить модель титула покупателя УКД из контента;</span>
+* ДПТ:
+** метод генерации ДПТ:
+*** <span style="color:#343433;">GenerateGoodsTransferSeller – сгенерировать контент титула продавца ДПТ;</span>
+*** <span style="color:#343433;">GenerateGoodsTransferBuyer – сгенерировать контент титула покупателя ДПТ</span>
+** метод парсинга ДПТ:
+*** <span style="color:#343433;">ParseGoodsTransferSeller – получить модель титула продавца ДПТ из контента;</span>
+*** <span style="color:#343433;">ParseGoodsTransferBuyer – получить модель титула покупателя ДПТ из контента</span>
+* ДПРР:
+** метод генерации ДПРР:
+*** <span style="color:#343433;">GenerateWorksTransferSeller – сгенерировать контент титула исполнителя ДПРР;</span>
+*** <span style="color:#343433;">GenerateWorksTransferBuyer – сгенерировать контент титула заказчика ДПРР</span>
+** метод парсинга ДПРР:
+*** <span style="color:#343433;">ParseWorksTransferSeller – получить модель титула продавца ДПРР из контента;</span>
+*** <span style="color:#343433;">ParseWorksTransferBuyer – получить модель титула покупателя ДПРР из контента</span>
+* ТОРГ-12 и Акт:
+** <span style="color:#343433;">GenerateTitleBuyer – сгенерировать титул покупателя для накладных и актов</span>
