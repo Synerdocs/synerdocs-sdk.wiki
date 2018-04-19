@@ -1,0 +1,144 @@
+Запрос:
+```xml
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+  <s:Header>
+    <Action s:mustUnderstand="1" xmlns="http://schemas.microsoft.com/ws/2005/05/addressing/none">http://synerdocs.ru/IExchangeService/GetFullDocumentInfo</Action>
+  </s:Header>
+  <s:Body>
+    <GetFullDocumentInfo xmlns="http://synerdocs.ru">
+      <authToken>96140722-079b-4b3f-b5ee-4e0cfc6173a5</authToken>
+      <boxId>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</boxId>
+      <documentId>14a90465-6e7c-4fb9-9f0d-94390678b732</documentId>
+      <requestParams xmlns:d4p1="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+        <d4p1:GetCard>false</d4p1:GetCard>
+        <d4p1:GetContent>false</d4p1:GetContent>
+        <d4p1:GetDocumentDeletionState>false</d4p1:GetDocumentDeletionState>
+        <d4p1:GetRelatedDocuments>true</d4p1:GetRelatedDocuments>
+        <d4p1:GetRevocationOffers>false</d4p1:GetRevocationOffers>
+        <d4p1:GetServiceDocuments>false</d4p1:GetServiceDocuments>
+        <d4p1:GetSigns>false</d4p1:GetSigns>
+        <d4p1:UserLogin i:nil="true" />
+      </requestParams>
+    </GetFullDocumentInfo>
+  </s:Body>
+</s:Envelope>
+```
+
+Ответ:
+```xml
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+  <s:Header />
+  <s:Body>
+    <GetFullDocumentInfoResponse xmlns="http://synerdocs.ru">
+      <GetFullDocumentInfoResult xmlns:a="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+        <a:AvailableOperations>96192</a:AvailableOperations>
+        <a:Comment>цвц</a:Comment>
+        <a:CountRelatedDocuments>1</a:CountRelatedDocuments>
+        <a:Document>
+          <a:Card i:nil="true" />
+          <a:Comment>цвц</a:Comment>
+          <a:Content i:nil="true" />
+          <a:CustomField i:nil="true" />
+          <a:Date i:nil="true" />
+          <a:DocumentType>Untyped</a:DocumentType>
+          <a:DocumentTypeEnum>
+            <a:Code>17</a:Code>
+            <a:Description>Соглашение об аннулировании</a:Description>
+            <a:Name>RevocationOffer</a:Name>
+          </a:DocumentTypeEnum>
+          <a:FileName>DP_PRANNUL_2TSa54d0950-a776-4ca7-a79a-d5a6c651fa6c_2TS972c1daba81d412f8d6c5bbf9706224c_20171116_9f5bd504-25b3-4088-81de-afa570800196.xml</a:FileName>
+          <a:FileSize>27369</a:FileSize>
+          <a:FromBoxId i:nil="true" />
+          <a:Id>14a90465-6e7c-4fb9-9f0d-94390678b732</a:Id>
+          <a:IsDeleted>false</a:IsDeleted>
+          <a:IsLegitimate>true</a:IsLegitimate>
+          <a:Name>Соглашение об аннулировании "new 1.txt" от 06.12.2017</a:Name>
+          <a:NeedReceipt>false</a:NeedReceipt>
+          <a:NeedSign>true</a:NeedSign>
+          <a:NonLegitimateReasons />
+          <a:NoticeRequired>false</a:NoticeRequired>
+          <a:Number i:nil="true" />
+          <a:ParentDocumentId>19fbd6b1-be43-4c80-9cbc-351099a282ef</a:ParentDocumentId>
+          <a:RelatedDocumentIds i:nil="true" xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+          <a:RootDocumentId i:nil="true" />
+          <a:SentDate>2017-12-06T07:50:17.5985196</a:SentDate>
+          <a:SourceDocumentId i:nil="true" />
+          <a:Sum i:nil="true" />
+          <a:UntypedKind i:nil="true" />
+        </a:Document>
+        <a:DocumentFlowStatusDescription>
+          <a:AdditionalStatus />
+          <a:AdditionalStatuses xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+          <a:Status>Ожидается подпись</a:Status>
+        </a:DocumentFlowStatusDescription>
+        <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+        <a:FromDepartmentId>9d4f22af-1221-4e6c-a92b-5f8ca548f873</a:FromDepartmentId>
+        <a:MessageId>86e4796f-dbb1-4436-b3ab-1fcb603f8842</a:MessageId>
+        <a:MultiStatus i:nil="true" />
+        <a:Recipients>
+          <a:MessageRecipientWithStatus>
+            <a:DepartmentId>180867d8-c435-42a1-9725-cd2a00cf8359</a:DepartmentId>
+            <a:OrganizationBoxId>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</a:OrganizationBoxId>
+            <a:DepartmentName>Офис</a:DepartmentName>
+            <a:OrganizationName>ПАО Озерный</a:OrganizationName>
+            <a:Status i:type="a:UntypedDocumentFlowStatus">
+              <a:AdditionalStatus i:nil="true" />
+              <a:DeliveryStatus>SentToRecipient</a:DeliveryStatus>
+              <a:SignStatus>WaitingForSign</a:SignStatus>
+            </a:Status>
+          </a:MessageRecipientWithStatus>
+        </a:Recipients>
+        <a:RelatedDocuments>
+          <a:Document>
+            <a:Card i:nil="true" />
+            <a:Comment i:nil="true" />
+            <a:Content i:nil="true" />
+            <a:CustomField i:nil="true" />
+            <a:Date i:nil="true" />
+            <a:DocumentType>Untyped</a:DocumentType>
+            <a:DocumentTypeEnum>
+              <a:Code>0</a:Code>
+              <a:Description>Неформализованный</a:Description>
+              <a:Name>Untyped</a:Name>
+            </a:DocumentTypeEnum>
+            <a:FileName i:nil="true" />
+            <a:FileSize>0</a:FileSize>
+            <a:FromBoxId i:nil="true" />
+            <a:Id>19fbd6b1-be43-4c80-9cbc-351099a282ef</a:Id>
+            <a:IsDeleted>false</a:IsDeleted>
+            <a:IsLegitimate>false</a:IsLegitimate>
+            <a:Name>new 1.txt</a:Name>
+            <a:NeedReceipt>false</a:NeedReceipt>
+            <a:NeedSign>false</a:NeedSign>
+            <a:NonLegitimateReasons />
+            <a:NoticeRequired>false</a:NoticeRequired>
+            <a:Number i:nil="true" />
+            <a:ParentDocumentId i:nil="true" />
+            <a:RelatedDocumentIds i:nil="true" xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+            <a:RootDocumentId i:nil="true" />
+            <a:SentDate>2017-11-16T08:52:20.5014583</a:SentDate>
+            <a:SourceDocumentId>14a90465-6e7c-4fb9-9f0d-94390678b732</a:SourceDocumentId>
+            <a:Sum i:nil="true" />
+            <a:UntypedKind i:nil="true" />
+          </a:Document>
+        </a:RelatedDocuments>
+        <a:RevocationOffers />
+        <a:RevocationStatus>NoRevocation</a:RevocationStatus>
+        <a:SentDate>2017-12-06T07:50:17.5985196</a:SentDate>
+        <a:ServiceDocuments i:nil="true" />
+        <a:ServiceDocumentsWithSimpleSignatures />
+        <a:Signs i:nil="true" />
+        <a:SimpleSignatures />
+        <a:Status i:type="a:UntypedDocumentFlowStatus">
+          <a:AdditionalStatus i:nil="true" />
+          <a:DeliveryStatus>SentToRecipient</a:DeliveryStatus>
+          <a:SignStatus>WaitingForSign</a:SignStatus>
+        </a:Status>
+        <a:Tags />
+        <a:To>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</a:To>
+        <a:ToDepartmentId>180867d8-c435-42a1-9725-cd2a00cf8359</a:ToDepartmentId>
+      </GetFullDocumentInfoResult>
+    </GetFullDocumentInfoResponse>
+  </s:Body>
+</s:Envelope>
+```

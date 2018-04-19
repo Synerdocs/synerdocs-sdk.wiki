@@ -1,0 +1,18 @@
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+	<s:Body>
+		<GetCertificateIssueShortInfoResponse xmlns="http://synerdocs.ru">
+			<GetCertificateIssueShortInfoResult xmlns:a="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+				<a:CertificateId>0fa31c0b-2419-4013-b7e0-1f9d418a7e94</a:CertificateId>
+				<a:CloudSubscriberId>74d072b8-e989-43f5-bbcb-c62a7d333518</a:CloudSubscriberId>
+				<a:ErrorMessage i:nil="true"/>
+				<a:Id>cd645db8-5bcd-4421-bd7d-16a21800c94f</a:Id>
+				<a:RequestId>cd645db8-5bcd-4421-bd7d-16a21800c94f</a:RequestId>
+				<a:Status>
+					<a:Code>7</a:Code>
+					<a:Description>Сертификат получен, но произошла ошибка при создании пользователя</a:Description>
+					<a:Name>UserCreationError</a:Name>
+				</a:Status>
+			</GetCertificateIssueShortInfoResult>
+		</GetCertificateIssueShortInfoResponse>
+	</s:Body>
+</s:Envelope>

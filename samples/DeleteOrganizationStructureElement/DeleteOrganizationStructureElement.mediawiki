@@ -1,0 +1,23 @@
+Запрос:
+```xml
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:DeleteOrganizationStructureElement>
+			<!-- Пользователь, для которого получен authToken, должен обладать правами администратора в оргнизации с OrganizationId -->
+			<syn:authToken>20d0587d-6378-4a48-bc2c-68d9fcc05232</syn:authToken>
+			<syn:organizationId>1478</syn:organizationId>
+			<syn:elementId>45711126-1672-4c04-a889-e8d4246daf38</syn:elementId>
+		</syn:DeleteOrganizationStructureElement>
+	</soapenv:Body>
+</soapenv:Envelope>
+```
+
+Ответ:
+```xml
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+	<s:Body>
+		<DeleteOrganizationStructureElementResponse xmlns="http://synerdocs.ru"/>
+	</s:Body>
+</s:Envelope>
+```

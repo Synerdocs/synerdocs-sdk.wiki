@@ -1,0 +1,35 @@
+Запрос:
+```xml
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:GetCertificateIssueShortInfo>
+			<syn:authToken>124135d2-f8b9-45bb-b68c-88919fa856f1</syn:authToken>
+			<syn:boxId>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</syn:boxId>
+			<syn:certificateIssueRequestId>3a5b5d22-d1a2-4239-93e5-a666e4418115</syn:certificateIssueRequestId>
+		</syn:GetCertificateIssueShortInfo>
+	</soapenv:Body>
+</soapenv:Envelope>
+```
+
+Ответ:
+```xml
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+	<s:Body>
+		<GetCertificateIssueShortInfoResponse xmlns="http://synerdocs.ru">
+			<GetCertificateIssueShortInfoResult xmlns:a="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+				<a:CertificateId>00000000-0000-0000-0000-000000000000</a:CertificateId>
+				<a:CloudSubscriberId/>
+				<a:ErrorMessage i:nil="true"/>
+				<a:Id>3a5b5d22-d1a2-4239-93e5-a666e4418115</a:Id>
+				<a:RequestId>3a5b5d22-d1a2-4239-93e5-a666e4418115</a:RequestId>
+				<a:Status>
+					<a:Code>0</a:Code>
+					<a:Description>Создана</a:Description>
+					<a:Name>Created</a:Name>
+				</a:Status>
+			</GetCertificateIssueShortInfoResult>
+		</GetCertificateIssueShortInfoResponse>
+	</s:Body>
+</s:Envelope>
+```

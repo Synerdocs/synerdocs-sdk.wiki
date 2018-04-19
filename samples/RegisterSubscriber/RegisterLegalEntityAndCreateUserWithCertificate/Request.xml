@@ -1,0 +1,88 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:arr="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:RegisterSubscriber>
+			<syn:request>
+				<mid:Organization>
+					<mid:Addresses>
+						<mid:OrganizationAddress>
+							<mid:AddressId>1</mid:AddressId>
+							<mid:AddressLocationType>
+								<mid:Code>0</mid:Code>
+							</mid:AddressLocationType>
+							<mid:RegionCode>18</mid:RegionCode>
+							<mid:AddressType>Legal</mid:AddressType>
+						</mid:OrganizationAddress>
+					</mid:Addresses>
+					<mid:ContactAuthType>
+						<mid:Code>1</mid:Code>
+					</mid:ContactAuthType>
+					<mid:Ifns>1834</mid:Ifns>
+					<mid:Inn>0974121845</mid:Inn>
+					<mid:Kpp>268243735</mid:Kpp>
+					<mid:LegalName>Общество с ограниченной ответственностью "Ижица"</mid:LegalName>
+					<mid:Name>ООО "Ижица"</mid:Name>
+					<mid:Ogrn>9022630178771</mid:Ogrn>
+					<mid:OrganizationType>
+						<mid:Code>1</mid:Code>
+					</mid:OrganizationType>
+				</mid:Organization>
+				<mid:ServiceReglamentAccepted>true</mid:ServiceReglamentAccepted>
+				<mid:Users>
+					<mid:UserRegistrationData>
+						<mid:Email>tatata@d1s112d11125sd.ru</mid:Email>
+						<mid:FirstName>Валентин</mid:FirstName>
+						<mid:LastName>Страхолюдов</mid:LastName>
+						<mid:Login>FirstLastMiddle121</mid:Login>
+						<mid:MiddleName>Поликарпович</mid:MiddleName>
+						<mid:Certificate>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
+BDYEOgQ+BEAEPwQ+BEAEMARCBDgEMgQ9BD4EMwQ+ACAENAQ+BDoEQwQ8BDUEPQRCBD4EPgQxBD4E
+QAQ+BEIEMDFDMEEGA1UECR46BDMALgAgBBgENgQ1BDIEQQQ6ACAEPwQ1BEAALgAgBCEENQQyBDUE
+QAQ9BEsEOQAgBDQALgAgADYAMTEVMBMGA1UEBx4MBBgENgQ1BDIEQQQ6MTkwNwYDVQQIHjAAMQA4
+ACAEIwQ0BDwEQwRABEIEQQQ6BDAETwAgBCAENQRBBD8EQwQxBDsEOAQ6BDAxCzAJBgNVBAYTAlJV
+MSMwIQYJKoZIhvcNAQkBFhRzdXBwb3J0QHN5bmVyZG9jcy5ydTEaMBgGCCqFAwOBAwEBEgwwMDE4
+MzUwNTY4MDkxITAfBgNVBAoeGAQeBB4EHgAgBBQEGAQgBBUEGgQiBCMEHDE3MDUGA1UEAx4uBCME
+JgAgADEAIAQTBCMEJgAgAFMAeQBuAGUAcgBkAG8AYwBzACAAdABlAHMAdIICMDkwHQYDVR0OBBYE
+FA76B5FaZj8J0XMCMsmvvzu6eXb2MAgGBiqFAwICAwNBALx/IFy63GO3UhTVnu+6mvDmZfrGHaaz
+oFUQp1zY1yrSrGkGe1cwcUy2Uq3S4IVSTyDmCCOuUbibfUDiNrIq6RM=
+</mid:Certificate>
+						<mid:IsAdmin>true</mid:IsAdmin>
+						<mid:Password>DxB1gma3</mid:Password>
+						<mid:Position>Директор</mid:Position>
+					</mid:UserRegistrationData>
+				</mid:Users>
+			</syn:request>
+		</syn:RegisterSubscriber>
+	</soapenv:Body>
+</soapenv:Envelope>

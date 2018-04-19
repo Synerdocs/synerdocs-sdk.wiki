@@ -1,0 +1,25 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:GetEmployee>
+			<syn:credentials>
+				<mid:AuthToken>f4d942d1-55a2-4ccc-83eb-87f375e7bb62</mid:AuthToken>
+				<mid:BoxAddress>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</mid:BoxAddress>
+			</syn:credentials>
+			<syn:request>
+			<!-- Элемент LoadingSettings должен быть указан всегда, даже если не указан ни один из вложенных элементов -->
+				<mid:LoadingSettings>
+					<!-- По умолчанию все настройки установлены как false. -->
+					<!-- Указание настроек не обязательно -->
+					<mid:WithCertificate>true</mid:WithCertificate>
+					<mid:WithOrganization>true</mid:WithOrganization>
+					<mid:WithSettings>true</mid:WithSettings>
+					<mid:WithUser>true</mid:WithUser>
+				</mid:LoadingSettings>
+				<!-- Если не указан ИД сотрудника, то будет возвращаена инфомрация о сотруднике, который вызвал метод.-->
+				<!-- Указание ИД не обязательно -->
+				<mid:EmployeeId>3488ad13-0c1d-4878-b63c-5d20c4d8f080</mid:EmployeeId>
+			</syn:request>
+		</syn:GetEmployee>
+	</soapenv:Body>
+</soapenv:Envelope>

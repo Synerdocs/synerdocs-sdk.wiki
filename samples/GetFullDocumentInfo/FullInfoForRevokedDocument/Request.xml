@@ -1,0 +1,22 @@
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+  <s:Header>
+    <Action s:mustUnderstand="1" xmlns="http://schemas.microsoft.com/ws/2005/05/addressing/none">http://synerdocs.ru/IExchangeService/GetFullDocumentInfo</Action>
+  </s:Header>
+  <s:Body>
+    <GetFullDocumentInfo xmlns="http://synerdocs.ru">
+      <authToken>96140722-079b-4b3f-b5ee-4e0cfc6173a5</authToken>
+      <boxId>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</boxId>
+      <documentId>14a90465-6e7c-4fb9-9f0d-94390678b732</documentId>
+      <requestParams xmlns:d4p1="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+        <d4p1:GetCard>false</d4p1:GetCard>
+        <d4p1:GetContent>false</d4p1:GetContent>
+        <d4p1:GetDocumentDeletionState>false</d4p1:GetDocumentDeletionState>
+        <d4p1:GetRelatedDocuments>true</d4p1:GetRelatedDocuments>
+        <d4p1:GetRevocationOffers>false</d4p1:GetRevocationOffers>
+        <d4p1:GetServiceDocuments>false</d4p1:GetServiceDocuments>
+        <d4p1:GetSigns>false</d4p1:GetSigns>
+        <d4p1:UserLogin i:nil="true" />
+      </requestParams>
+    </GetFullDocumentInfo>
+  </s:Body>
+</s:Envelope>

@@ -1,0 +1,45 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:mid1="http://schemas.datacontract.org/2004/07/Midway.ObjectModel.Common">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:SearchEmployees>
+			<syn:credentials>
+				<mid:AuthToken>bb0bb49b-5f27-4a5d-af0e-000019d68da5</mid:AuthToken>
+				<mid:BoxAddress>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</mid:BoxAddress>
+			</syn:credentials>
+			<syn:request xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+				<mid:FilterSettings>
+					<mid:Filter i:type="mid:CompositeFilterCondition">
+						<mid:Conditions>
+							<!-- При указании в качестве параметров поиска объекта класса FilterCondition запрос строится по принципу (ВидПоля1 Оператор1 Значение1) Оператор (ВидПоля2 Оператор2 Значение2) Оператор .... -->
+							<mid:FilterConditionBase i:type="mid:FilterCondition">
+								<!-- В качестве значения параметра FieldName должно быть указано значение из перечисления -->
+								<mid:FieldName>
+									<mid:Code>9</mid:Code>
+								</mid:FieldName>
+								<mid:Operator>
+									<mid:Code>1</mid:Code>
+								</mid:Operator>
+								<mid:Value>true</mid:Value>
+							</mid:FilterConditionBase>
+							<mid:FilterConditionBase i:type="mid:FilterCondition">
+								<mid:FieldName>
+									<mid:Code>12</mid:Code>
+								</mid:FieldName>
+								<mid:Operator>
+									<mid:Code>5</mid:Code>
+								</mid:Operator>
+								<mid:Value>2017-09-25T00:00:00</mid:Value>
+							</mid:FilterConditionBase>
+						</mid:Conditions>
+						<mid:Operator>
+							<mid:Code>1</mid:Code>
+						</mid:Operator>
+					</mid:Filter>
+				</mid:FilterSettings>
+				<mid:LoadingSettings>
+					<mid:WithCertificate>true</mid:WithCertificate>
+				</mid:LoadingSettings>
+			</syn:request>
+		</syn:SearchEmployees>
+	</soapenv:Body>
+</soapenv:Envelope>

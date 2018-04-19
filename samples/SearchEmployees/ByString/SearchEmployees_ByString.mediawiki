@@ -1,0 +1,122 @@
+Запрос:
+```xml
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:mid1="http://schemas.datacontract.org/2004/07/Midway.ObjectModel.Common">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:SearchEmployees>
+			<syn:credentials>
+				<mid:AuthToken>f4d942d1-55a2-4ccc-83eb-87f375e7bb62</mid:AuthToken>
+				<mid:BoxAddress>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</mid:BoxAddress>
+			</syn:credentials>
+			<syn:request>
+				<mid:FilterSettings>
+					<mid:Filter/>
+					<mid:SearchString>Градский</mid:SearchString>
+				</mid:FilterSettings>
+				<mid:LoadingSettings/>
+			</syn:request>
+		</syn:SearchEmployees>
+	</soapenv:Body>
+</soapenv:Envelope>
+```
+
+Ответ:
+```xml
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+	<s:Body>
+		<SearchEmployeesResponse xmlns="http://synerdocs.ru">
+			<SearchEmployeesResult xmlns:a="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+				<a:Items>
+					<a:Employee>
+						<a:AvailableDepartments i:nil="true"/>
+						<a:Certificate>
+							<a:CertificateId>0</a:CertificateId>
+							<a:ExpiryDate>0001-01-01T00:00:00</a:ExpiryDate>
+							<a:IsTest>false</a:IsTest>
+							<a:IssuerName i:nil="true"/>
+							<a:LegalPerson i:nil="true"/>
+							<a:Login i:nil="true"/>
+							<a:OrganizationId>0</a:OrganizationId>
+							<a:PublicKey i:nil="true"/>
+							<a:QualifiedCertificate>false</a:QualifiedCertificate>
+							<a:Raw i:nil="true"/>
+							<a:SerialNumber i:nil="true"/>
+							<a:SignatureAlgorithm i:nil="true"/>
+							<a:StartDate>0001-01-01T00:00:00</a:StartDate>
+							<a:Thumbprint i:nil="true"/>
+						</a:Certificate>
+						<a:Id>3488ad13-0c1d-4878-b63c-5d20c4d8f080</a:Id>
+						<a:InvoiceReglamentAccepted>true</a:InvoiceReglamentAccepted>
+						<a:IsAdmin>true</a:IsAdmin>
+						<a:IsDeleted>false</a:IsDeleted>
+						<a:Organization>
+							<a:Addresses/>
+							<a:Bank i:nil="true"/>
+							<a:Bik i:nil="true"/>
+							<a:BoxAddress i:nil="true"/>
+							<a:ContactAuthType>Accept</a:ContactAuthType>
+							<a:CorrespondentAccount i:nil="true"/>
+							<a:CurrentAccount i:nil="true"/>
+							<a:EdiSubscriberStatus>
+								<a:Code>0</a:Code>
+								<a:Description>Не зарегистрирована как абонент EDI</a:Description>
+								<a:Name>NotRegistered</a:Name>
+							</a:EdiSubscriberStatus>
+							<a:ExchangeWithIndividualEnabled>false</a:ExchangeWithIndividualEnabled>
+							<a:Fax i:nil="true"/>
+							<a:FeatureConfirmReceiptEnabled>false</a:FeatureConfirmReceiptEnabled>
+							<a:FirstName i:nil="true"/>
+							<a:Ifns i:nil="true"/>
+							<a:Inn i:nil="true"/>
+							<a:InvoiceReglamentAccepted>false</a:InvoiceReglamentAccepted>
+							<a:IsForeignCompany>false</a:IsForeignCompany>
+							<a:IsJuridical>true</a:IsJuridical>
+							<a:Kpp i:nil="true"/>
+							<a:LastName i:nil="true"/>
+							<a:LegalAddress i:nil="true"/>
+							<a:LegalForm i:nil="true"/>
+							<a:LegalName i:nil="true"/>
+							<a:MailingAddress i:nil="true"/>
+							<a:MiddleName i:nil="true"/>
+							<a:Name i:nil="true"/>
+							<a:Ogrn i:nil="true"/>
+							<a:OperatorCode i:nil="true"/>
+							<a:OperatorServiceName i:nil="true"/>
+							<a:OrganizationId>0</a:OrganizationId>
+							<a:OrganizationStatus>NonActive</a:OrganizationStatus>
+							<a:OrganizationType>LegalEntity</a:OrganizationType>
+							<a:RoamingPackageRecipientId i:nil="true"/>
+							<a:ServiceCode i:nil="true"/>
+							<a:ServiceReglamentAccepted>false</a:ServiceReglamentAccepted>
+							<a:State i:nil="true"/>
+							<a:StateRegistrationCert i:nil="true"/>
+							<a:Tel i:nil="true"/>
+							<a:Version>0</a:Version>
+						</a:Organization>
+						<a:OrganizationBoxId>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</a:OrganizationBoxId>
+						<a:Position>Специалист по ЗИ</a:Position>
+						<a:Settings/>
+						<a:User>
+							<a:Comment i:nil="true"/>
+							<a:Email i:nil="true"/>
+							<a:FirstName i:nil="true"/>
+							<a:LastName i:nil="true"/>
+							<a:Login i:nil="true"/>
+							<a:MiddleName i:nil="true"/>
+							<a:Phone i:nil="true"/>
+							<a:Skype i:nil="true"/>
+							<a:Snils i:nil="true"/>
+							<a:TimeZone i:nil="true"/>
+						</a:User>
+					</a:Employee>
+				</a:Items>
+				<a:Paging xmlns:b="http://schemas.datacontract.org/2004/07/Midway.ObjectModel.Common">
+					<b:First>0</b:First>
+					<b:PageSize>25</b:PageSize>
+				</a:Paging>
+				<a:Total>1</a:Total>
+			</SearchEmployeesResult>
+		</SearchEmployeesResponse>
+	</s:Body>
+</s:Envelope>
+```

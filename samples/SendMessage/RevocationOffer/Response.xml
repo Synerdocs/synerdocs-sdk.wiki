@@ -1,0 +1,23 @@
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+   <s:Body>
+      <SendMessageResponse xmlns="http://synerdocs.ru">
+         <SendMessageResult xmlns:a="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+            <a:DocumentIds>
+               <a:LocalServerId>
+                  <a:LocalId>43261196-df02-46c1-bd7b-b18c4ef61766</a:LocalId>
+                  <a:ServiceId>db5c4c4a-5624-4f1a-964d-03196cecc9cc</a:ServiceId>
+               </a:LocalServerId>
+            </a:DocumentIds>
+            <a:Log i:nil="true" xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays"/>
+            <a:MessageId>c9017964-bf7e-4605-96dd-400249e92ea8</a:MessageId>
+            <a:SentDate>2018-03-05T08:55:11.5202876Z</a:SentDate>
+            <a:SignIds>
+               <a:LocalServerId>
+                  <a:LocalId>24111786-d302-46c1-bd7b-b18c4ef61116</a:LocalId>
+                  <a:ServiceId>f07e72f1-478c-48a9-b119-8cfdd7180f52</a:ServiceId>
+               </a:LocalServerId>
+            </a:SignIds>
+         </SendMessageResult>
+      </SendMessageResponse>
+   </s:Body>
+</s:Envelope>

@@ -1,0 +1,9 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:GetRequiredNotices>
+			<syn:authToken>bb0bb49b-5f27-4a5d-af0e-000019d68da5</syn:authToken>
+			<syn:boxId>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</syn:boxId>
+		</syn:GetRequiredNotices>
+	</soapenv:Body>
+</soapenv:Envelope>

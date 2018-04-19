@@ -1,0 +1,16 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:GetOrganizationBy>
+			<syn:authToken>20d0587d-6378-4a48-bc2c-68d9fcc05232</syn:authToken>
+			<syn:boxId>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</syn:boxId>
+			<!-- Значение из перечисления OrganizationByCriteria -->
+			<syn:criteria>ByInnKpp</syn:criteria>
+			<syn:values>
+				<mid:Inn>3221399519</mid:Inn>
+				<!-- Kpp необязательный параметр -->
+				<mid:Kpp>322101001</mid:Kpp>
+			</syn:values>
+		</syn:GetOrganizationBy>
+	</soapenv:Body>
+</soapenv:Envelope>

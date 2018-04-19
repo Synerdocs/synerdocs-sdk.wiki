@@ -1,0 +1,140 @@
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+  <s:Header />
+  <s:Body>
+    <GetDocumentEntriesResponse xmlns="http://synerdocs.ru">
+      <GetDocumentEntriesResult xmlns:a="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+        <a:Items>
+          <a:DocumentEntryItem>
+            <a:AvailableOperations>227266</a:AvailableOperations>
+            <a:Comment i:nil="true" />
+            <a:CustomField i:nil="true" />
+            <a:Date>2017-03-16T00:00:00</a:Date>
+            <a:DocumentFlowStatusDescription>
+              <a:AdditionalStatus />
+              <a:AdditionalStatuses xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+              <a:Status>Выставлен</a:Status>
+            </a:DocumentFlowStatusDescription>
+            <a:DocumentId>cf9d81db-6d15-41a0-beee-6250fae91baf</a:DocumentId>
+            <a:DocumentTags />
+            <a:DocumentType>Invoice</a:DocumentType>
+            <a:DocumentTypeEnum>
+              <a:Code>1</a:Code>
+              <a:Description>Счет-фактура</a:Description>
+              <a:Name>Invoice</a:Name>
+            </a:DocumentTypeEnum>
+            <a:FlowType>SentSigned</a:FlowType>
+            <a:Flows i:nil="true" />
+            <a:FromDepartmentId>9d4f22af-1221-4e6c-a92b-5f8ca548f873</a:FromDepartmentId>
+            <a:FromOrganizationName>ООО Звездный</a:FromOrganizationName>
+            <a:HasRelatedDocuments>false</a:HasRelatedDocuments>
+            <a:Id>6ac50abb-0723-413d-b4de-c51691763cc3</a:Id>
+            <a:MessageFrom>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:MessageFrom>
+            <a:MessageId>fce95b82-ad52-4eec-9ebc-45b5e47affd8</a:MessageId>
+            <a:MultiStatus i:nil="true" />
+            <a:Name>Счет-фактура № 123 от 16.03.2017 г.</a:Name>
+            <a:Nds>2723.22</a:Nds>
+            <a:NeedReceipt>false</a:NeedReceipt>
+            <a:NeedSign>false</a:NeedSign>
+            <a:Number>123</a:Number>
+            <a:Recipients>
+              <a:MessageRecipientWithStatus>
+                <a:DepartmentId>ea9b6f86-63ed-4a41-a1e1-5cf6ca18cf39</a:DepartmentId>
+                <a:OrganizationBoxId>8609cc24abe74f9b93bd1d19af6b01a6@synerdocs.ru</a:OrganizationBoxId>
+                <a:DepartmentName>Головное подразделение</a:DepartmentName>
+                <a:OrganizationName>Тестовая организация 1254</a:OrganizationName>
+                <a:Status i:type="a:InvoiceDocumentFlowStatus">
+                  <a:BuyerFlow>InvoiceCharged</a:BuyerFlow>
+                  <a:Date>2017-03-16T00:00:00</a:Date>
+                  <a:IsFinished>true</a:IsFinished>
+                  <a:ModificationStatus>Unchanged</a:ModificationStatus>
+                  <a:Number>123</a:Number>
+                  <a:SellerFlow>InvoiceCharged</a:SellerFlow>
+                  <a:Total>17852.22</a:Total>
+                </a:Status>
+              </a:MessageRecipientWithStatus>
+            </a:Recipients>
+            <a:RevocationStatus>NoRevocation</a:RevocationStatus>
+            <a:SentDate>2017-03-16T13:19:46.3113422</a:SentDate>
+            <a:Status i:type="a:InvoiceDocumentFlowStatus">
+              <a:BuyerFlow>InvoiceCharged</a:BuyerFlow>
+              <a:Date>2017-03-16T00:00:00</a:Date>
+              <a:IsFinished>true</a:IsFinished>
+              <a:ModificationStatus>Unchanged</a:ModificationStatus>
+              <a:Number>123</a:Number>
+              <a:SellerFlow>InvoiceCharged</a:SellerFlow>
+              <a:Total>17852.22</a:Total>
+            </a:Status>
+            <a:Sum>17852.22</a:Sum>
+            <a:Tags />
+            <a:UntypedKind i:nil="true" />
+          </a:DocumentEntryItem>
+          <a:DocumentEntryItem>
+            <a:AvailableOperations>227266</a:AvailableOperations>
+            <a:Comment i:nil="true" />
+            <a:CustomField i:nil="true" />
+            <a:Date>2017-03-16T00:00:00</a:Date>
+            <a:DocumentFlowStatusDescription>
+              <a:AdditionalStatus />
+              <a:AdditionalStatuses xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+              <a:Status>Выставлен</a:Status>
+            </a:DocumentFlowStatusDescription>
+            <a:DocumentId>cf85e4e9-9a03-4342-8b79-aec907c9200f</a:DocumentId>
+            <a:DocumentTags />
+            <a:DocumentType>Invoice</a:DocumentType>
+            <a:DocumentTypeEnum>
+              <a:Code>1</a:Code>
+              <a:Description>Счет-фактура</a:Description>
+              <a:Name>Invoice</a:Name>
+            </a:DocumentTypeEnum>
+            <a:FlowType>SentSigned</a:FlowType>
+            <a:Flows i:nil="true" />
+            <a:FromDepartmentId>9d4f22af-1221-4e6c-a92b-5f8ca548f873</a:FromDepartmentId>
+            <a:FromOrganizationName>ООО Звездный</a:FromOrganizationName>
+            <a:HasRelatedDocuments>false</a:HasRelatedDocuments>
+            <a:Id>cd66b5e0-aca3-4869-a413-66bc336f6e97</a:Id>
+            <a:MessageFrom>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:MessageFrom>
+            <a:MessageId>5215ab35-5495-481d-89b9-e3a06cdfc384</a:MessageId>
+            <a:MultiStatus i:nil="true" />
+            <a:Name>Счет-фактура № 123 от 16.03.2017 г.</a:Name>
+            <a:Nds>0.18</a:Nds>
+            <a:NeedReceipt>false</a:NeedReceipt>
+            <a:NeedSign>false</a:NeedSign>
+            <a:Number>123</a:Number>
+            <a:Recipients>
+              <a:MessageRecipientWithStatus>
+                <a:DepartmentId>f32843d6-fe88-4c0b-babc-4beeb922a74e</a:DepartmentId>
+                <a:OrganizationBoxId>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</a:OrganizationBoxId>
+                <a:DepartmentName>Головное</a:DepartmentName>
+                <a:OrganizationName>ПАО Озерный</a:OrganizationName>
+                <a:Status i:type="a:InvoiceDocumentFlowStatus">
+                  <a:BuyerFlow>InvoiceCharged</a:BuyerFlow>
+                  <a:Date>2017-03-16T00:00:00</a:Date>
+                  <a:IsFinished>true</a:IsFinished>
+                  <a:ModificationStatus>Unchanged</a:ModificationStatus>
+                  <a:Number>123</a:Number>
+                  <a:SellerFlow>InvoiceCharged</a:SellerFlow>
+                  <a:Total>1.18</a:Total>
+                </a:Status>
+              </a:MessageRecipientWithStatus>
+            </a:Recipients>
+            <a:RevocationStatus>NoRevocation</a:RevocationStatus>
+            <a:SentDate>2017-03-16T04:22:15.7687361</a:SentDate>
+            <a:Status i:type="a:InvoiceDocumentFlowStatus">
+              <a:BuyerFlow>InvoiceCharged</a:BuyerFlow>
+              <a:Date>2017-03-16T00:00:00</a:Date>
+              <a:IsFinished>true</a:IsFinished>
+              <a:ModificationStatus>Unchanged</a:ModificationStatus>
+              <a:Number>123</a:Number>
+              <a:SellerFlow>InvoiceCharged</a:SellerFlow>
+              <a:Total>1.18</a:Total>
+            </a:Status>
+            <a:Sum>1.18</a:Sum>
+            <a:Tags />
+            <a:UntypedKind i:nil="true" />
+          </a:DocumentEntryItem>
+        </a:Items>
+        <a:Total>619</a:Total>
+      </GetDocumentEntriesResult>
+    </GetDocumentEntriesResponse>
+  </s:Body>
+</s:Envelope>

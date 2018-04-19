@@ -1,0 +1,10 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:GetCertificateIssueShortInfo>
+			<syn:authToken>124135d2-f8b9-45bb-b68c-88919fa856f1</syn:authToken>
+			<syn:boxId>e9a984453b4f43cba3418345b5b0b321@synerdocs.ru</syn:boxId>
+			<syn:certificateIssueRequestId>85f0a478-18c7-4dc0-a579-9c37451615e5</syn:certificateIssueRequestId>
+		</syn:GetCertificateIssueShortInfo>
+	</soapenv:Body>
+</soapenv:Envelope>

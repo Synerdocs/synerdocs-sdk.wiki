@@ -1,0 +1,13 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:GetOrganizationStructure>
+			<syn:authToken>20d0587d-6378-4a48-bc2c-68d9fcc05232</syn:authToken>
+			<!-- Указывается идентификатор организации, от имени которой запрашивается организационная структуру оргнизации с organizationId -->
+			<!-- Пользователь, для которого получен authToken, должен иметь доступ (быть сотрудником) организации с boxId -->
+			<syn:boxId>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</syn:boxId>
+			<!-- Организация, для которой получаем оргнизационную структуру -->
+			<syn:organizationId>1478</syn:organizationId>
+		</syn:GetOrganizationStructure>
+	</soapenv:Body>
+</soapenv:Envelope>

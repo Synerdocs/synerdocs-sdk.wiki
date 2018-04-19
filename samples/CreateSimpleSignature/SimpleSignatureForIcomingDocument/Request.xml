@@ -1,0 +1,17 @@
+<soapenv:Envelope xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:CreateSimpleSignature>
+			<syn:credentials>
+				<mid:AuthToken>9628411f-525e-4ae6-bf80-043f83234b4d</mid:AuthToken>
+				<mid:BoxAddress>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</mid:BoxAddress>
+			</syn:credentials>
+			<syn:request>
+				<mid:Comment>123</mid:Comment>
+				<mid:Document i:type="mid:SimpleSignatureCreationDocumentId">
+					<mid:Id>73d376a4-ffe4-4186-aed5-21500f874321</mid:Id>
+				</mid:Document>
+			</syn:request>
+		</syn:CreateSimpleSignature>
+	</soapenv:Body>
+</soapenv:Envelope>

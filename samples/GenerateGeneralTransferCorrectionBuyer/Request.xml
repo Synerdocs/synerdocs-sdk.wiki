@@ -1,0 +1,47 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:arr="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:GenerateGeneralTransferCorrectionBuyer>
+			<syn:authToken>3bb42806-c5b6-4e7c-b13c-82b8ad8e27a6</syn:authToken>
+			<syn:boxId>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</syn:boxId>
+			<syn:documentId>c9f76437-0538-4490-8273-7c77ee751352</syn:documentId>
+			<syn:model>
+				<mid:ApprovalInfo>
+					<mid:Description>С изменением стоимости согласен</mid:Description>
+				</mid:ApprovalInfo>
+				<mid:Drafter>
+					<mid:OrganizationName>ООО Звездный</mid:OrganizationName>
+				</mid:Drafter>
+				<mid:ExecutedFunction>
+					<mid:Code>4</mid:Code>
+				</mid:ExecutedFunction>
+				<mid:Signers>
+					<mid:Signer>
+						<mid:AuthorityArea>
+							<mid:Code>3</mid:Code>
+						</mid:AuthorityArea>
+						<mid:AuthorityBase>Должностные обязанности</mid:AuthorityBase>
+						<mid:FullName>
+							<mid:FirstName>Владимир</mid:FirstName>
+							<mid:LastName>Градский</mid:LastName>
+							<mid:MiddleName>Георгиевич</mid:MiddleName>
+						</mid:FullName>
+						<mid:Inn>3221399519</mid:Inn>
+						<mid:OrganizationType>
+							<mid:Code>1</mid:Code>
+						</mid:OrganizationType>
+						<mid:Position>Заведующий складом</mid:Position>
+						<mid:SignerType>
+							<mid:Code>1</mid:Code>
+						</mid:SignerType>
+					</mid:Signer>
+				</mid:Signers>
+			</syn:model>
+			<syn:options>
+				<mid:RecipientBoxId>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</mid:RecipientBoxId>
+				<mid:SenderBoxId>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</mid:SenderBoxId>
+				<mid:ValidateContent>true</mid:ValidateContent>
+			</syn:options>
+		</syn:GenerateGeneralTransferCorrectionBuyer>
+	</soapenv:Body>
+</soapenv:Envelope>

@@ -1,0 +1,10 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:GenerateRevocationOffer>
+			<syn:authToken>9628411f-525e-4ae6-bf80-043f83234b4d</syn:authToken>
+			<syn:boxId>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</syn:boxId>
+			<syn:documentId>73d376a4-ffe4-4186-aed5-21500f874321</syn:documentId>
+		</syn:GenerateRevocationOffer>
+	</soapenv:Body>
+</soapenv:Envelope>

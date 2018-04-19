@@ -1,0 +1,11 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:GetMessages>
+			<syn:authToken>68cc14ee-c4af-45dd-b197-9614dfe41462</syn:authToken>
+			<syn:afterMessageId>9f0405fb-d4e2-433d-8f08-c8d65ba0507b</syn:afterMessageId>
+			<syn:fromBox>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</syn:fromBox>
+			<!--<syn:toBox>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</syn:toBox>-->
+		</syn:GetMessages>
+	</soapenv:Body>
+</soapenv:Envelope>

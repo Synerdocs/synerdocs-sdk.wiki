@@ -1,0 +1,56 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:arr="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:RegisterSubscriber>
+			<syn:request>
+				<mid:Organization>
+					<mid:Addresses>
+						<mid:OrganizationAddress>
+							<mid:AddressId>1</mid:AddressId>
+							<mid:AddressLocationType>
+								<mid:Code>0</mid:Code>
+							</mid:AddressLocationType>
+							<mid:RegionCode>18</mid:RegionCode>
+							<mid:AddressType>Legal</mid:AddressType>
+						</mid:OrganizationAddress>
+					</mid:Addresses>
+					<mid:ContactAuthType>
+						<mid:Code>1</mid:Code>
+					</mid:ContactAuthType>
+					<mid:FirstName>Валентин</mid:FirstName>
+					<mid:Inn>576906146400</mid:Inn>
+					<mid:LastName>Страхолюдов</mid:LastName>
+					<mid:MiddleName>Поликарпович</mid:MiddleName>
+					<mid:Name>Страхолюдов Валентин Поликарпович</mid:Name>
+					<mid:OrganizationType>
+						<mid:Code>3</mid:Code>
+					</mid:OrganizationType>
+				</mid:Organization>
+				<mid:ServiceReglamentAccepted>true</mid:ServiceReglamentAccepted>
+				<mid:Users>
+					<mid:UserRegistrationData>
+						<mid:Email>tatata@d1s11221d121125sd.ru</mid:Email>
+						<mid:FirstName>Валентин</mid:FirstName>
+						<mid:LastName>Страхолюдов</mid:LastName>
+						<mid:Login>FirstLastMiddle122221</mid:Login>
+						<mid:MiddleName>Поликарпович</mid:MiddleName>
+						<mid:Snils>98920538972</mid:Snils>
+						<mid:IsAdmin>true</mid:IsAdmin>
+						<mid:Password>DxB1gma3</mid:Password>
+						<mid:Settings>
+							<mid:SettingData>
+								<mid:SettingType>
+									<!--Возможность использовать простую ЭП:-->
+									<mid:Code>16</mid:Code>
+								</mid:SettingType>
+								<mid:Value>
+									<mid:ValueText>true</mid:ValueText>
+								</mid:Value>
+							</mid:SettingData>
+						</mid:Settings>
+					</mid:UserRegistrationData>
+				</mid:Users>
+			</syn:request>
+		</syn:RegisterSubscriber>
+	</soapenv:Body>
+</soapenv:Envelope>

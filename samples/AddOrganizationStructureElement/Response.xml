@@ -1,0 +1,7 @@
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+	<s:Body>
+		<AddOrganizationStructureElementResponse xmlns="http://synerdocs.ru">
+			<AddOrganizationStructureElementResult>45711126-1672-4c04-a889-e8d4246daf38</AddOrganizationStructureElementResult>
+		</AddOrganizationStructureElementResponse>
+	</s:Body>
+</s:Envelope>

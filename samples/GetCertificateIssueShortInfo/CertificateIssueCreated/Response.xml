@@ -1,0 +1,18 @@
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+	<s:Body>
+		<GetCertificateIssueShortInfoResponse xmlns="http://synerdocs.ru">
+			<GetCertificateIssueShortInfoResult xmlns:a="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+				<a:CertificateId>00000000-0000-0000-0000-000000000000</a:CertificateId>
+				<a:CloudSubscriberId/>
+				<a:ErrorMessage i:nil="true"/>
+				<a:Id>3a5b5d22-d1a2-4239-93e5-a666e4418115</a:Id>
+				<a:RequestId>3a5b5d22-d1a2-4239-93e5-a666e4418115</a:RequestId>
+				<a:Status>
+					<a:Code>0</a:Code>
+					<a:Description>Создана</a:Description>
+					<a:Name>Created</a:Name>
+				</a:Status>
+			</GetCertificateIssueShortInfoResult>
+		</GetCertificateIssueShortInfoResponse>
+	</s:Body>
+</s:Envelope>

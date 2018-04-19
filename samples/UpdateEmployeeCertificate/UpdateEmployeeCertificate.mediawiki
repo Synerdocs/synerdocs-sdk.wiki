@@ -1,0 +1,949 @@
+Запрос:
+```xml
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:UpdateEmployeeCertificate>
+			<syn:credentials>
+				<mid:AuthToken>f4d942d1-55a2-4ccc-83eb-87f375e7bb62</mid:AuthToken>
+				<mid:BoxAddress>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</mid:BoxAddress>
+			</syn:credentials>
+			<syn:request>
+				<mid:CertificateRaw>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
+QAQ/BD4EQAQwBEIEOAQyBD0EPgQzBD4AIAQ0BD4EOgRDBDwENQQ9BEIEPgQ+BDEEPgRABD4EQgQw
+MUMwQQYDVQQJHjoEMwAuACAEGAQ2BDUEMgRBBDoAIAQ/BDUEQAAuACAEIQQ1BDIENQRABD0ESwQ5
+ACAENAAuACAANgAxMRUwEwYDVQQHHgwEGAQ2BDUEMgRBBDoxOTA3BgNVBAgeMAAxADgAIAQjBDQE
+PARDBEAEQgRBBDoEMARPACAEIAQ1BEEEPwRDBDEEOwQ4BDoEMDELMAkGA1UEBhMCUlUxIzAhBgkq
+hkiG9w0BCQEWFHN1cHBvcnRAc3luZXJkb2NzLnJ1MRowGAYIKoUDA4EDAQESDDAwMTgzNTA1Njgw
+OTEhMB8GA1UECh4YBB4EHgQeACAEFAQYBCAEFQQaBCIEIwQcMTcwNQYDVQQDHi4EIwQmACAAMQAg
+BBMEIwQmACAAUwB5AG4AZQByAGQAbwBjAHMAIAB0AGUAcwB0ggIwOTAdBgNVHQ4EFgQUM3TrNcR9
+Ad46ajRsxdKIlR9rfogwCAYGKoUDAgIDA0EA6I96hA3wJveozXXUkyJ/mqaBDVwTiBJfkrRK3nrM
+s4w+Yl1yb//qClm6zZLUQlM3duuS7SNuoyJ1OPzGYTyB2Q==</mid:CertificateRaw>
+			</syn:request>
+		</syn:UpdateEmployeeCertificate>
+	</soapenv:Body>
+</soapenv:Envelope>
+```
+
+Ответ:
+```xml
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+	<s:Body>
+		<UpdateEmployeeCertificateResponse xmlns="http://synerdocs.ru">
+			<UpdateEmployeeCertificateResult xmlns:a="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+				<a:Status>
+					<a:Code>0</a:Code>
+					<a:Description>Операция выполнена успешно</a:Description>
+					<a:Name>Success</a:Name>
+				</a:Status>
+				<a:ValidationResult>
+					<a:Fields>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Проверка на отзыв по СОС</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Версия</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Номер</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Алгоритм поSignatureAlgorithmдписи: корректность</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Алгоритм подписи: соответствие ГОСТ</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Срок действия: дата начала</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Срок действия: дата окончания</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Открытый ключ</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Issuer: Common Name</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Issuer: ОГРН</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Issuer: ИНН</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text>Отсутствует</a:Text>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Issuer: СНИЛС</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Issuer: Код страны</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Issuer: Регион РФ</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Issuer: Город (населенный пункт)</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Issuer: Наименование организации</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Issuer: Подразделение организации</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Subject: Common Name</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Subject: ОГРН</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Subject: ИНН</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Subject: СНИЛС</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Subject: Код страны</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Subject: Регион РФ</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Subject: Город (населенный пункт)</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Subject: Наименование организации</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Subject: Подразделение организации</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Subject: Должность</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Субъект</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Срок действия</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>SubjectSignTool</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>IssuerSignTool</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>AuthorityKeyIdentifier</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>KeyUsage</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>ExtendedKeyUsage</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>CertificatePolicies</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+						<a:ModelValidationResult>
+							<a:Fields i:nil="true"/>
+							<a:Messages>
+								<a:ModelValidationMessage>
+									<a:Category>
+										<a:Code>0</a:Code>
+										<a:Description>Неизвестная категория</a:Description>
+										<a:Name>Unknown</a:Name>
+									</a:Category>
+									<a:Status>
+										<a:Code>0</a:Code>
+										<a:Description>Успешная проверка</a:Description>
+										<a:Name>Success</a:Name>
+									</a:Status>
+									<a:Text i:nil="true"/>
+								</a:ModelValidationMessage>
+							</a:Messages>
+							<a:Name>Единая зона доверия</a:Name>
+							<a:Status>
+								<a:Code>0</a:Code>
+								<a:Description>Успешная проверка</a:Description>
+								<a:Name>Success</a:Name>
+							</a:Status>
+						</a:ModelValidationResult>
+					</a:Fields>
+					<a:Messages i:nil="true"/>
+					<a:Name i:nil="true"/>
+					<a:Status>
+						<a:Code>0</a:Code>
+						<a:Description>Успешная проверка</a:Description>
+						<a:Name>Success</a:Name>
+					</a:Status>
+				</a:ValidationResult>
+			</UpdateEmployeeCertificateResult>
+		</UpdateEmployeeCertificateResponse>
+	</s:Body>
+</s:Envelope>
+```

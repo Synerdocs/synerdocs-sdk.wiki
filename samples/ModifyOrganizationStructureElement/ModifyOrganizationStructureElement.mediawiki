@@ -1,0 +1,27 @@
+Запрос:
+```xml
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:ModifyOrganizationStructureElement>
+			<syn:authToken>d4952c32-8ab3-4d97-aec3-4c9c2030db34</syn:authToken>
+			<syn:element>
+				<mid:Code>2</mid:Code>
+				<mid:Id>457f0926-1672-4c04-a889-e8d4246daf38</mid:Id>
+				<mid:Name>Склад № 5</mid:Name>
+				<mid:OrganizationId>1478</mid:OrganizationId>
+				<mid:ParentId>f32843d6-fe88-4c0b-babc-4beeb922a74e</mid:ParentId>
+			</syn:element>
+		</syn:ModifyOrganizationStructureElement>
+	</soapenv:Body>
+</soapenv:Envelope>
+```
+
+Ответ:
+```xml
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+	<s:Body>
+		<ModifyOrganizationStructureElementResponse xmlns="http://synerdocs.ru"/>
+	</s:Body>
+</s:Envelope>
+```

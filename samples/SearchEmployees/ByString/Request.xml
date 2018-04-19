@@ -1,0 +1,18 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:mid1="http://schemas.datacontract.org/2004/07/Midway.ObjectModel.Common">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:SearchEmployees>
+			<syn:credentials>
+				<mid:AuthToken>f4d942d1-55a2-4ccc-83eb-87f375e7bb62</mid:AuthToken>
+				<mid:BoxAddress>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</mid:BoxAddress>
+			</syn:credentials>
+			<syn:request>
+				<mid:FilterSettings>
+					<mid:Filter/>
+					<mid:SearchString>Градский</mid:SearchString>
+				</mid:FilterSettings>
+				<mid:LoadingSettings/>
+			</syn:request>
+		</syn:SearchEmployees>
+	</soapenv:Body>
+</soapenv:Envelope>

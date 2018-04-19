@@ -1,0 +1,71 @@
+Запрос:
+```xml
+<soapenv:Envelope xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:CreateSimpleSignature>
+			<syn:credentials>
+				<mid:AuthToken>9628411f-525e-4ae6-bf80-043f83234b4d</mid:AuthToken>
+				<mid:BoxAddress>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</mid:BoxAddress>
+			</syn:credentials>
+			<syn:request>
+				<mid:Comment>123</mid:Comment>
+				<mid:Document i:type="mid:SimpleSignatureCreationDocumentId">
+					<mid:Id>73d376a4-ffe4-4186-aed5-21500f874321</mid:Id>
+				</mid:Document>
+			</syn:request>
+		</syn:CreateSimpleSignature>
+	</soapenv:Body>
+</soapenv:Envelope>
+```
+
+Ответ:
+```xml
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+   <s:Body>
+      <CreateSimpleSignatureResponse xmlns="http://synerdocs.ru">
+         <CreateSimpleSignatureResult xmlns:a="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+            <a:Status>
+               <a:Code>0</a:Code>
+               <a:Description>Операция выполнена успешно</a:Description>
+               <a:Name>Success</a:Name>
+            </a:Status>
+            <a:ValidationResult i:nil="true"/>
+            <a:Signature>
+               <a:AttributesHash>r2f+XUUSZmU1+xwlNClsZc+mYkiO+SbUVBNGBIhZhoXwdlzlQ++/0DH4JzskJrGw673x/nLogbj/Fq02vRgMog==</a:AttributesHash>
+               <a:DocumentHash>Tf9Oo0DwqCPxXT9PAati6uDl2lecy4Ufjbnf6ExYsrN7iZA6dA4e4XLaeTpuedVg5ff5vQWKEqKAQz7W+kZRCg==</a:DocumentHash>
+               <a:DocumentId>73d376a4-ffe4-4186-aed5-21500f874321</a:DocumentId>
+               <a:Id i:nil="true"/>
+               <a:IsValid>true</a:IsValid>
+               <a:Raw>PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0id2luZG93cy0xMjUxIiBzdGFuZGFsb25lPSJ5ZXMiPz4NCjzP8O7x8uD/3c/E7urz7OXt8uAgxODy4NHu5+Tg7ej/PSIyMDE4LTAzLTA1VDA0OjEyOjM0LjY3Nzc0NzlaIiDC5fDx6P89IjEuMCIgyMTE7urz7OXt8uA9IjczZDM3NmE0LWZmZTQtNDE4Ni1hZWQ1LTIxNTAwZjg3NDMyMSIg1eX4wPLw6OHz8u7iPSJyMmYrWFVVU1ptVTEreHdsTkNsc1pjK21Za2lPK1NiVVZCTkdCSWhaaG9Yd2RsemxRKysvMERINEp6c2tKckd3NjczeC9uTG9nYmovRnEwMnZSZ01vZz09IiDV5fjE7urz7OXt8uA9IlRmOU9vMER3cUNQeFhUOVBBYXRpNnVEbDJsZWN5NFVmamJuZjZFeFlzck43aVpBNmRBNGU0WExhZVRwdWVkVmc1ZmY1dlFXS0VxS0FRejdXK2taUkNnPT0iIMru5M/w7uLl8OroPSJrU0c3Zk5wTHgwNllvNllqUzBSUlBGK3N6em9HblVKaFh0enI4S2JuNXNXa2JlK3JmOG44ZExlbWJsNEViTG9IclR1aUpZQjdyNUpmWFFtYTdULysrQT09Ij4NCiAgPNDl6uLo5+jy+8/w7vHy7undzyDN4Ojs5e3u4uDt6OXO8OPg7ejn4Pbo6D0iz8DOIM7n5fDt++kiIM7D0M09IjEwMTMyMjEzOTk1MTciIMjNzT0iMzIyMTM5OTUxOSIgys/PPSIzMjIxMDEwMDEiIMTu6+bt7vHy/D0ix+Di5eTz/vno6SDx6uvg5O7sILkgMSIg1MjOPSLD8ODk8ero6SDC6+Dk6Ozo8CDD5e7w4+jl4uj3IiDRzcjL0T0iOTY3OTE2NDU4ODkiIEUtbWFpbD0iZ3JhZEB6dmV6ZGEuY29tLnJmdC51YSIgyu7s7OXt8uDw6Ok9IjEyMyIgLz4NCjwvz/Du8fLg/93PxO7q8+zl7fLgPg==</a:Raw>
+               <a:Requisites>
+                  <a:Comment>123</a:Comment>
+                  <a:Employee>
+                     <a:Email>grad@zvezda.com.rft.ua</a:Email>
+                     <a:FullName>
+                        <a:FirstName>Владимир</a:FirstName>
+                        <a:LastName>Градский</a:LastName>
+                        <a:MiddleName>Георгиевич</a:MiddleName>
+                     </a:FullName>
+                     <a:Position>Заведующий складом № 1</a:Position>
+                     <a:Snils>96791645889</a:Snils>
+                  </a:Employee>
+                  <a:Organization>
+                     <a:Inn>3221399519</a:Inn>
+                     <a:Kpp>322101001</a:Kpp>
+                     <a:Name>ПАО Озерный</a:Name>
+                     <a:Ogrn>1013221399517</a:Ogrn>
+                     <a:StateRegistrationCert i:nil="true"/>
+                  </a:Organization>
+               </a:Requisites>
+               <a:SenderBoxId i:nil="true"/>
+               <a:SignatureMark i:nil="true"/>
+               <a:SignedAt>2018-03-05T04:12:34.6777479Z</a:SignedAt>
+               <a:ValidationCode>kSG7fNpLx06Yo6YjS0RRPF+szzoGnUJhXtzr8Kbn5sWkbe+rf8n8dLembl4EbLoHrTuiJYB7r5JfXQma7T/++A==</a:ValidationCode>
+               <a:Version>1.0</a:Version>
+            </a:Signature>
+         </CreateSimpleSignatureResult>
+      </CreateSimpleSignatureResponse>
+   </s:Body>
+</s:Envelope>
+```

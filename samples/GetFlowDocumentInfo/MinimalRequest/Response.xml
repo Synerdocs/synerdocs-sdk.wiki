@@ -1,0 +1,387 @@
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+	<s:Body>
+		<GetFlowDocumentInfoResponse xmlns="http://synerdocs.ru">
+			<GetFlowDocumentInfoResult xmlns:a="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+				<a:AvailableOperations>96192</a:AvailableOperations>
+				<a:Comment/>
+				<a:CountRelatedDocuments>0</a:CountRelatedDocuments>
+				<a:Document>
+					<a:Card i:nil="true"/>
+					<a:Comment/>
+					<a:Content i:nil="true"/>
+					<a:CustomField i:nil="true"/>
+					<a:Date i:nil="true"/>
+					<a:DocumentType>Untyped</a:DocumentType>
+					<a:DocumentTypeEnum>
+						<a:Code>0</a:Code>
+						<a:Description>Неформализованный</a:Description>
+						<a:Name>Untyped</a:Name>
+					</a:DocumentTypeEnum>
+					<a:FileName>123.txt</a:FileName>
+					<a:FileSize>2784003</a:FileSize>
+					<a:FromBoxId i:nil="true"/>
+					<a:Id>825624bd-9d6f-47dd-8912-010e8cc89812</a:Id>
+					<a:IsDeleted>false</a:IsDeleted>
+					<a:IsLegitimate>true</a:IsLegitimate>
+					<a:Name>123.txt</a:Name>
+					<a:NeedReceipt>false</a:NeedReceipt>
+					<a:NeedSign>true</a:NeedSign>
+					<a:NonLegitimateReasons/>
+					<a:NoticeRequired>true</a:NoticeRequired>
+					<a:Number i:nil="true"/>
+					<a:ParentDocumentId i:nil="true"/>
+					<a:RelatedDocumentIds i:nil="true" xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays"/>
+					<a:RootDocumentId i:nil="true"/>
+					<a:SentDate>2018-04-13T04:03:01.500681</a:SentDate>
+					<a:SourceDocumentId i:nil="true"/>
+					<a:Sum i:nil="true"/>
+					<a:UntypedKind i:nil="true"/>
+				</a:Document>
+				<a:DocumentFlowStatusDescription>
+					<a:AdditionalStatus/>
+					<a:AdditionalStatuses xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays"/>
+					<a:Status>Ожидается подпись</a:Status>
+				</a:DocumentFlowStatusDescription>
+				<a:DocumentTags/>
+				<a:From>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</a:From>
+				<a:FromDepartmentId>c01db91e-d26b-4982-981c-96adaeae615a</a:FromDepartmentId>
+				<a:MessageId>885637ae-c5ae-4037-939b-e096b9b14a79</a:MessageId>
+				<a:MultiStatus i:nil="true"/>
+				<a:Recipients>
+					<a:MessageRecipientWithStatus>
+						<a:DepartmentId>9d4f22af-1221-4e6c-a92b-5f8ca548f873</a:DepartmentId>
+						<a:OrganizationBoxId>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:OrganizationBoxId>
+						<a:DepartmentName>Головное подразделение</a:DepartmentName>
+						<a:OrganizationName>ООО Звездный</a:OrganizationName>
+						<a:Status i:type="a:UntypedDocumentFlowStatus">
+							<a:AdditionalStatus i:nil="true"/>
+							<a:DeliveryStatus>SentToRecipient</a:DeliveryStatus>
+							<a:SignStatus>WaitingForSign</a:SignStatus>
+						</a:Status>
+					</a:MessageRecipientWithStatus>
+				</a:Recipients>
+				<a:RelatedDocuments/>
+				<a:RevocationOffers/>
+				<a:RevocationStatus>NoRevocation</a:RevocationStatus>
+				<a:SentDate>2018-04-13T04:03:01.500681</a:SentDate>
+				<a:ServiceDocuments/>
+				<a:ServiceDocumentsWithSimpleSignatures/>
+				<a:Signs>
+					<a:Sign>
+						<a:DocumentId>825624bd-9d6f-47dd-8912-010e8cc89812</a:DocumentId>
+						<a:From>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</a:From>
+						<a:Id>c6be4549-e0b4-4daf-8e20-1e97222d71c3</a:Id>
+						<a:IsValid>true</a:IsValid>
+						<a:ParentId i:nil="true"/>
+						<a:Raw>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</a:Raw>
+						<a:SentDate>2018-04-13T04:03:01.500681</a:SentDate>
+						<a:SignatureMark>
+							<a:Code>0</a:Code>
+							<a:Description>Признак не указан</a:Description>
+							<a:Name>None</a:Name>
+						</a:SignatureMark>
+						<a:Subject>Градский Владимир Георгиевич</a:Subject>
+						<a:TimeStamp>2018-04-13T04:03:03</a:TimeStamp>
+					</a:Sign>
+				</a:Signs>
+				<a:SimpleSignatures/>
+				<a:Status i:type="a:UntypedDocumentFlowStatus">
+					<a:AdditionalStatus i:nil="true"/>
+					<a:DeliveryStatus>SentToRecipient</a:DeliveryStatus>
+					<a:SignStatus>WaitingForSign</a:SignStatus>
+				</a:Status>
+				<a:Tags/>
+				<a:To>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:To>
+				<a:ToDepartmentId>9d4f22af-1221-4e6c-a92b-5f8ca548f873</a:ToDepartmentId>
+				<a:Entries>
+					<a:DocumentEntry>
+						<a:Comment i:nil="true"/>
+						<a:DepartmentId>c01db91e-d26b-4982-981c-96adaeae615a</a:DepartmentId>
+						<a:DocumentFlowStatusDescription>
+							<a:AdditionalStatus/>
+							<a:AdditionalStatuses xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays"/>
+							<a:Status>Ожидается подпись</a:Status>
+						</a:DocumentFlowStatusDescription>
+						<a:DocumentId>825624bd-9d6f-47dd-8912-010e8cc89812</a:DocumentId>
+						<a:FlowType>SentSigned</a:FlowType>
+						<a:Flows i:nil="true"/>
+						<a:Id>8402b0c7-4e36-43ae-81d6-c7aa74044205</a:Id>
+						<a:NeedReceipt>false</a:NeedReceipt>
+						<a:NeedSign>true</a:NeedSign>
+						<a:OrganizationBox>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</a:OrganizationBox>
+						<a:SentDate>2018-04-13T04:03:01.500681</a:SentDate>
+					</a:DocumentEntry>
+					<a:DocumentEntry>
+						<a:Comment i:nil="true"/>
+						<a:DepartmentId>c01db91e-d26b-4982-981c-96adaeae615a</a:DepartmentId>
+						<a:DocumentFlowStatusDescription>
+							<a:AdditionalStatus/>
+							<a:AdditionalStatuses xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays"/>
+							<a:Status>Ожидается подпись</a:Status>
+						</a:DocumentFlowStatusDescription>
+						<a:DocumentId>825624bd-9d6f-47dd-8912-010e8cc89812</a:DocumentId>
+						<a:FlowType>SentForward</a:FlowType>
+						<a:Flows>
+							<a:DocumentFlow>
+								<a:Comment i:nil="true"/>
+								<a:FlowDate>2018-04-13T04:05:42.6692186</a:FlowDate>
+								<a:FlowType>SentForward</a:FlowType>
+								<a:Id>5a1d8f63-df6a-49e2-a354-c2319c080fc7</a:Id>
+								<a:ReceiveDate i:nil="true"/>
+								<a:RecipientDepartment>
+									<a:AdditionalInfo i:nil="true"/>
+									<a:Code>MAIN</a:Code>
+									<a:Id>0439efa7-fd19-4e0d-bd29-e9f53e69b32f</a:Id>
+									<a:IsDeleted>false</a:IsDeleted>
+									<a:Kpp i:nil="true"/>
+									<a:Name>Головной офис (г. Москва)</a:Name>
+									<a:OrganizationId>110</a:OrganizationId>
+									<a:ParentId i:nil="true"/>
+								</a:RecipientDepartment>
+								<a:RecipientOrganization>
+									<a:Addresses/>
+									<a:Bank i:nil="true"/>
+									<a:Bik i:nil="true"/>
+									<a:BoxAddress>gazprom@midway.com</a:BoxAddress>
+									<a:ContactAuthType>Accept</a:ContactAuthType>
+									<a:CorrespondentAccount i:nil="true"/>
+									<a:CurrentAccount i:nil="true"/>
+									<a:EdiSubscriberStatus>
+										<a:Code>0</a:Code>
+										<a:Description>Не зарегистрирована как абонент EDI</a:Description>
+										<a:Name>NotRegistered</a:Name>
+									</a:EdiSubscriberStatus>
+									<a:ExchangeWithIndividualEnabled>false</a:ExchangeWithIndividualEnabled>
+									<a:Fax i:nil="true"/>
+									<a:FeatureConfirmReceiptEnabled>false</a:FeatureConfirmReceiptEnabled>
+									<a:FirstName i:nil="true"/>
+									<a:Ifns i:nil="true"/>
+									<a:Inn>9616999185</a:Inn>
+									<a:InvoiceReglamentAccepted>true</a:InvoiceReglamentAccepted>
+									<a:IsForeignCompany>false</a:IsForeignCompany>
+									<a:IsJuridical>true</a:IsJuridical>
+									<a:Kpp>963101000</a:Kpp>
+									<a:LastName i:nil="true"/>
+									<a:LegalAddress i:nil="true"/>
+									<a:LegalForm>ОАО</a:LegalForm>
+									<a:LegalName>ООО "НефтеПродукт"</a:LegalName>
+									<a:MailingAddress i:nil="true"/>
+									<a:MiddleName i:nil="true"/>
+									<a:Name>ООО "НефтеПродукт"</a:Name>
+									<a:Ogrn>1031803027037</a:Ogrn>
+									<a:OperatorCode i:nil="true"/>
+									<a:OperatorServiceName i:nil="true"/>
+									<a:OrganizationId>110</a:OrganizationId>
+									<a:OrganizationStatus>Active</a:OrganizationStatus>
+									<a:OrganizationType>LegalEntity</a:OrganizationType>
+									<a:RoamingPackageRecipientId i:nil="true"/>
+									<a:ServiceCode i:nil="true"/>
+									<a:ServiceReglamentAccepted>true</a:ServiceReglamentAccepted>
+									<a:State i:nil="true"/>
+									<a:StateRegistrationCert i:nil="true"/>
+									<a:Tel i:nil="true"/>
+									<a:Version>0</a:Version>
+								</a:RecipientOrganization>
+								<a:RecipientSign i:nil="true"/>
+								<a:RecipientSimpleSignature i:nil="true"/>
+								<a:RecipientStatus>SignRequested</a:RecipientStatus>
+								<a:RecipientUser i:nil="true"/>
+								<a:RejectDate i:nil="true"/>
+								<a:SenderDepartment>
+									<a:AdditionalInfo i:nil="true"/>
+									<a:Code>3001</a:Code>
+									<a:Id>c01db91e-d26b-4982-981c-96adaeae615a</a:Id>
+									<a:IsDeleted>false</a:IsDeleted>
+									<a:Kpp i:nil="true"/>
+									<a:Name>Склад №1</a:Name>
+									<a:OrganizationId>1478</a:OrganizationId>
+									<a:ParentId>c8287208-35c6-4110-aa97-a4362a068a86</a:ParentId>
+								</a:SenderDepartment>
+								<a:SenderOrganization>
+									<a:Addresses/>
+									<a:Bank i:nil="true"/>
+									<a:Bik i:nil="true"/>
+									<a:BoxAddress>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</a:BoxAddress>
+									<a:ContactAuthType>Accept</a:ContactAuthType>
+									<a:CorrespondentAccount i:nil="true"/>
+									<a:CurrentAccount i:nil="true"/>
+									<a:EdiSubscriberStatus>
+										<a:Code>0</a:Code>
+										<a:Description>Не зарегистрирована как абонент EDI</a:Description>
+										<a:Name>NotRegistered</a:Name>
+									</a:EdiSubscriberStatus>
+									<a:ExchangeWithIndividualEnabled>false</a:ExchangeWithIndividualEnabled>
+									<a:Fax i:nil="true"/>
+									<a:FeatureConfirmReceiptEnabled>false</a:FeatureConfirmReceiptEnabled>
+									<a:FirstName i:nil="true"/>
+									<a:Ifns i:nil="true"/>
+									<a:Inn>3221399519</a:Inn>
+									<a:InvoiceReglamentAccepted>true</a:InvoiceReglamentAccepted>
+									<a:IsForeignCompany>false</a:IsForeignCompany>
+									<a:IsJuridical>true</a:IsJuridical>
+									<a:Kpp>322101001</a:Kpp>
+									<a:LastName i:nil="true"/>
+									<a:LegalAddress i:nil="true"/>
+									<a:LegalForm>ООО</a:LegalForm>
+									<a:LegalName>ПАО Озерный</a:LegalName>
+									<a:MailingAddress i:nil="true"/>
+									<a:MiddleName i:nil="true"/>
+									<a:Name>ПАО Озерный</a:Name>
+									<a:Ogrn>1013221399517</a:Ogrn>
+									<a:OperatorCode i:nil="true"/>
+									<a:OperatorServiceName i:nil="true"/>
+									<a:OrganizationId>1478</a:OrganizationId>
+									<a:OrganizationStatus>Active</a:OrganizationStatus>
+									<a:OrganizationType>LegalEntity</a:OrganizationType>
+									<a:RoamingPackageRecipientId i:nil="true"/>
+									<a:ServiceCode i:nil="true"/>
+									<a:ServiceReglamentAccepted>true</a:ServiceReglamentAccepted>
+									<a:State i:nil="true"/>
+									<a:StateRegistrationCert i:nil="true"/>
+									<a:Tel i:nil="true"/>
+									<a:Version>0</a:Version>
+								</a:SenderOrganization>
+								<a:SenderSign i:nil="true"/>
+								<a:SenderSimpleSignature i:nil="true"/>
+								<a:SenderStatus>SentUnsigned</a:SenderStatus>
+								<a:SignDate i:nil="true"/>
+							</a:DocumentFlow>
+						</a:Flows>
+						<a:Id>37136167-fea3-4b0a-aa1c-7fb0537b4a4a</a:Id>
+						<a:NeedReceipt>false</a:NeedReceipt>
+						<a:NeedSign>true</a:NeedSign>
+						<a:OrganizationBox>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</a:OrganizationBox>
+						<a:SentDate>2018-04-13T04:05:42.6692186</a:SentDate>
+					</a:DocumentEntry>
+				</a:Entries>
+				<a:FlowType>SentSigned</a:FlowType>
+				<a:Flows>
+					<a:DocumentFlow>
+						<a:Comment i:nil="true"/>
+						<a:FlowDate>2018-04-13T04:05:42.6692186</a:FlowDate>
+						<a:FlowType>SentForward</a:FlowType>
+						<a:Id>5a1d8f63-df6a-49e2-a354-c2319c080fc7</a:Id>
+						<a:ReceiveDate i:nil="true"/>
+						<a:RecipientDepartment>
+							<a:AdditionalInfo i:nil="true"/>
+							<a:Code>MAIN</a:Code>
+							<a:Id>0439efa7-fd19-4e0d-bd29-e9f53e69b32f</a:Id>
+							<a:IsDeleted>false</a:IsDeleted>
+							<a:Kpp i:nil="true"/>
+							<a:Name>Головной офис (г. Москва)</a:Name>
+							<a:OrganizationId>110</a:OrganizationId>
+							<a:ParentId i:nil="true"/>
+						</a:RecipientDepartment>
+						<a:RecipientOrganization>
+							<a:Addresses/>
+							<a:Bank i:nil="true"/>
+							<a:Bik i:nil="true"/>
+							<a:BoxAddress>gazprom@midway.com</a:BoxAddress>
+							<a:ContactAuthType>Accept</a:ContactAuthType>
+							<a:CorrespondentAccount i:nil="true"/>
+							<a:CurrentAccount i:nil="true"/>
+							<a:EdiSubscriberStatus>
+								<a:Code>0</a:Code>
+								<a:Description>Не зарегистрирована как абонент EDI</a:Description>
+								<a:Name>NotRegistered</a:Name>
+							</a:EdiSubscriberStatus>
+							<a:ExchangeWithIndividualEnabled>false</a:ExchangeWithIndividualEnabled>
+							<a:Fax i:nil="true"/>
+							<a:FeatureConfirmReceiptEnabled>false</a:FeatureConfirmReceiptEnabled>
+							<a:FirstName i:nil="true"/>
+							<a:Ifns i:nil="true"/>
+							<a:Inn>9616999185</a:Inn>
+							<a:InvoiceReglamentAccepted>true</a:InvoiceReglamentAccepted>
+							<a:IsForeignCompany>false</a:IsForeignCompany>
+							<a:IsJuridical>true</a:IsJuridical>
+							<a:Kpp>963101000</a:Kpp>
+							<a:LastName i:nil="true"/>
+							<a:LegalAddress i:nil="true"/>
+							<a:LegalForm>ОАО</a:LegalForm>
+							<a:LegalName>ООО "НефтеПродукт"</a:LegalName>
+							<a:MailingAddress i:nil="true"/>
+							<a:MiddleName i:nil="true"/>
+							<a:Name>ООО "НефтеПродукт"</a:Name>
+							<a:Ogrn>1031803027037</a:Ogrn>
+							<a:OperatorCode i:nil="true"/>
+							<a:OperatorServiceName i:nil="true"/>
+							<a:OrganizationId>110</a:OrganizationId>
+							<a:OrganizationStatus>Active</a:OrganizationStatus>
+							<a:OrganizationType>LegalEntity</a:OrganizationType>
+							<a:RoamingPackageRecipientId i:nil="true"/>
+							<a:ServiceCode i:nil="true"/>
+							<a:ServiceReglamentAccepted>true</a:ServiceReglamentAccepted>
+							<a:State i:nil="true"/>
+							<a:StateRegistrationCert i:nil="true"/>
+							<a:Tel i:nil="true"/>
+							<a:Version>0</a:Version>
+						</a:RecipientOrganization>
+						<a:RecipientSign i:nil="true"/>
+						<a:RecipientSimpleSignature i:nil="true"/>
+						<a:RecipientStatus>SignRequested</a:RecipientStatus>
+						<a:RecipientUser i:nil="true"/>
+						<a:RejectDate i:nil="true"/>
+						<a:SenderDepartment>
+							<a:AdditionalInfo i:nil="true"/>
+							<a:Code>3001</a:Code>
+							<a:Id>c01db91e-d26b-4982-981c-96adaeae615a</a:Id>
+							<a:IsDeleted>false</a:IsDeleted>
+							<a:Kpp i:nil="true"/>
+							<a:Name>Склад №1</a:Name>
+							<a:OrganizationId>1478</a:OrganizationId>
+							<a:ParentId>c8287208-35c6-4110-aa97-a4362a068a86</a:ParentId>
+						</a:SenderDepartment>
+						<a:SenderOrganization>
+							<a:Addresses/>
+							<a:Bank i:nil="true"/>
+							<a:Bik i:nil="true"/>
+							<a:BoxAddress>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</a:BoxAddress>
+							<a:ContactAuthType>Accept</a:ContactAuthType>
+							<a:CorrespondentAccount i:nil="true"/>
+							<a:CurrentAccount i:nil="true"/>
+							<a:EdiSubscriberStatus>
+								<a:Code>0</a:Code>
+								<a:Description>Не зарегистрирована как абонент EDI</a:Description>
+								<a:Name>NotRegistered</a:Name>
+							</a:EdiSubscriberStatus>
+							<a:ExchangeWithIndividualEnabled>false</a:ExchangeWithIndividualEnabled>
+							<a:Fax i:nil="true"/>
+							<a:FeatureConfirmReceiptEnabled>false</a:FeatureConfirmReceiptEnabled>
+							<a:FirstName i:nil="true"/>
+							<a:Ifns i:nil="true"/>
+							<a:Inn>3221399519</a:Inn>
+							<a:InvoiceReglamentAccepted>true</a:InvoiceReglamentAccepted>
+							<a:IsForeignCompany>false</a:IsForeignCompany>
+							<a:IsJuridical>true</a:IsJuridical>
+							<a:Kpp>322101001</a:Kpp>
+							<a:LastName i:nil="true"/>
+							<a:LegalAddress i:nil="true"/>
+							<a:LegalForm>ООО</a:LegalForm>
+							<a:LegalName>ПАО Озерный</a:LegalName>
+							<a:MailingAddress i:nil="true"/>
+							<a:MiddleName i:nil="true"/>
+							<a:Name>ПАО Озерный</a:Name>
+							<a:Ogrn>1013221399517</a:Ogrn>
+							<a:OperatorCode i:nil="true"/>
+							<a:OperatorServiceName i:nil="true"/>
+							<a:OrganizationId>1478</a:OrganizationId>
+							<a:OrganizationStatus>Active</a:OrganizationStatus>
+							<a:OrganizationType>LegalEntity</a:OrganizationType>
+							<a:RoamingPackageRecipientId i:nil="true"/>
+							<a:ServiceCode i:nil="true"/>
+							<a:ServiceReglamentAccepted>true</a:ServiceReglamentAccepted>
+							<a:State i:nil="true"/>
+							<a:StateRegistrationCert i:nil="true"/>
+							<a:Tel i:nil="true"/>
+							<a:Version>0</a:Version>
+						</a:SenderOrganization>
+						<a:SenderSign i:nil="true"/>
+						<a:SenderSimpleSignature i:nil="true"/>
+						<a:SenderStatus>SentUnsigned</a:SenderStatus>
+						<a:SignDate i:nil="true"/>
+					</a:DocumentFlow>
+				</a:Flows>
+			</GetFlowDocumentInfoResult>
+		</GetFlowDocumentInfoResponse>
+	</s:Body>
+</s:Envelope>

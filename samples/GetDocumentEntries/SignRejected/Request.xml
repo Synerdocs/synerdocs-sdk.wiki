@@ -1,0 +1,30 @@
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+  <s:Header>
+    <Action s:mustUnderstand="1" xmlns="http://schemas.microsoft.com/ws/2005/05/addressing/none">http://synerdocs.ru/IExchangeService/GetDocumentEntries</Action>
+  </s:Header>
+  <s:Body>
+    <GetDocumentEntries xmlns="http://synerdocs.ru">
+      <authToken>37060534-312f-4910-b9af-f4379d584c88</authToken>
+      <options xmlns:d4p1="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+        <d4p1:BoxFrom>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</d4p1:BoxFrom>
+        <d4p1:BoxTo i:nil="true" />
+        <d4p1:ContragentBoxIds xmlns:d5p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+        <d4p1:DocumentRevocationStatuses />
+        <d4p1:DocumentSignStatuses>
+          <d4p1:DocumentSignStatus>SignRejected</d4p1:DocumentSignStatus>
+        </d4p1:DocumentSignStatuses>
+        <d4p1:DocumentTypeEnums />
+        <d4p1:DocumentTypes />
+        <d4p1:First>10</d4p1:First>
+        <d4p1:From i:nil="true" />
+        <d4p1:InvoiceFlowStatuses />
+        <d4p1:Max>2</d4p1:Max>
+        <d4p1:NeedReceipt i:nil="true" />
+        <d4p1:To i:nil="true" />
+        <d4p1:DocumentFlowTypes>
+          <d4p1:DocumentFlowType>SentSigned</d4p1:DocumentFlowType>
+        </d4p1:DocumentFlowTypes>
+      </options>
+    </GetDocumentEntries>
+  </s:Body>
+</s:Envelope>

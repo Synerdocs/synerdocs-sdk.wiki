@@ -1,0 +1,98 @@
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+	<s:Body>
+		<CreateCertificateIssueRequestFromFileResponse xmlns="http://synerdocs.ru">
+			<CreateCertificateIssueRequestFromFileResult xmlns:a="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+				<a:Result>
+					<a:CloudProviderType>
+						<a:Code>1</a:Code>
+						<a:Description>ЗАО "Калуга Астрал"</a:Description>
+						<a:Name>KalugaAstral</a:Name>
+					</a:CloudProviderType>
+					<a:CloudSubscriberId/>
+					<a:Id>2fc77787-c633-44c1-8e70-fcb6fb34699d</a:Id>
+					<a:IntegrationProjectId>caa251ef-13b5-42b5-a826-9578a1127519</a:IntegrationProjectId>
+					<a:Organization>
+						<a:ActualAddress i:nil="true"/>
+						<a:Email>123test@test.test</a:Email>
+						<a:FullName>ПАО Озерный</a:FullName>
+						<a:Inn>3221399519</a:Inn>
+						<a:Kpp>322101001</a:Kpp>
+						<a:LegalAddress>
+							<a:Apartment>25</a:Apartment>
+							<a:Building>а</a:Building>
+							<a:City>Брянск</a:City>
+							<a:District/>
+							<a:House>25</a:House>
+							<a:Locality/>
+							<a:PostalCode>241000</a:PostalCode>
+							<a:RegionCode>32</a:RegionCode>
+							<a:Street>Мира</a:Street>
+						</a:LegalAddress>
+						<a:MobilePhoneNumber>89508328198</a:MobilePhoneNumber>
+						<a:Ogrn>1126730103015</a:Ogrn>
+						<a:OrganizationType>
+							<a:Code>1</a:Code>
+							<a:Description>Юридическое лицо</a:Description>
+							<a:Name>LegalEntity</a:Name>
+						</a:OrganizationType>
+						<a:PhoneNumber/>
+						<a:ShortName>ПАО Озерный</a:ShortName>
+					</a:Organization>
+					<a:PartnerId/>
+					<a:Representative>
+						<a:BirthDate>23.11.1988</a:BirthDate>
+						<a:BirthPlace>с. Сигаево Сарапуского района Удмуртской АССР</a:BirthPlace>
+						<a:Citizenship>RUS</a:Citizenship>
+						<a:Email>3434@test.test</a:Email>
+						<a:FullName>
+							<a:FirstName>Градский</a:FirstName>
+							<a:LastName>Владимир</a:LastName>
+							<a:MiddleName>Георгиевич</a:MiddleName>
+						</a:FullName>
+						<a:Gender>
+							<a:Code>1</a:Code>
+							<a:Description>Мужской</a:Description>
+							<a:Name>Male</a:Name>
+						</a:Gender>
+						<a:IdentityDocument>
+							<a:IdentityDocumentType>
+								<a:Code>21</a:Code>
+								<a:Description>Паспорт гражданина РФ</a:Description>
+								<a:Name>RussianCitizenPassport</a:Name>
+							</a:IdentityDocumentType>
+							<a:IssueDate>2009-07-14T00:00:00</a:IssueDate>
+							<a:IssuedBy>отделом УФМС России по Удсуртской республике в Октябрьском р-не города Ижевска</a:IssuedBy>
+							<a:IssuerDepartmentCode>123-009</a:IssuerDepartmentCode>
+							<a:Number>9409</a:Number>
+							<a:Series>005463</a:Series>
+						</a:IdentityDocument>
+						<a:MobilePhoneNumber i:nil="true"/>
+						<a:OrganizationalUnit i:nil="true"/>
+						<a:Position>Генеральный директор</a:Position>
+						<a:SignQualification>
+							<a:Code>3</a:Code>
+							<a:Description>Директор и бухгалтер</a:Description>
+							<a:Name>DirectorAndAccountant</a:Name>
+						</a:SignQualification>
+						<a:Snils>96791645889</a:Snils>
+					</a:Representative>
+					<a:RequestType>
+						<a:Code>1</a:Code>
+						<a:Description>Регистрация</a:Description>
+						<a:Name>Registration</a:Name>
+					</a:RequestType>
+				</a:Result>
+				<a:ValidationResult>
+					<a:Fields/>
+					<a:Messages/>
+					<a:Name i:nil="true"/>
+					<a:Status>
+						<a:Code>0</a:Code>
+						<a:Description>Успешная проверка</a:Description>
+						<a:Name>Success</a:Name>
+					</a:Status>
+				</a:ValidationResult>
+			</CreateCertificateIssueRequestFromFileResult>
+		</CreateCertificateIssueRequestFromFileResponse>
+	</s:Body>
+</s:Envelope>

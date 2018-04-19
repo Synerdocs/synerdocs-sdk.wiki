@@ -1,0 +1,123 @@
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+	<s:Body>
+		<GetOrganizationByResponse xmlns="http://synerdocs.ru">
+			<GetOrganizationByResult xmlns:a="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+				<a:Addresses>
+					<a:OrganizationAddress>
+						<a:AddressId>2791</a:AddressId>
+						<a:AddressLocationType i:nil="true"/>
+						<a:Apartment>25</a:Apartment>
+						<a:Building>а</a:Building>
+						<a:City>Брянск</a:City>
+						<a:CountryCode>643</a:CountryCode>
+						<a:District i:nil="true"/>
+						<a:ForeignStreetAddress i:nil="true"/>
+						<a:House>25</a:House>
+						<a:IsForeign>false</a:IsForeign>
+						<a:Locality i:nil="true"/>
+						<a:PostOfficeBox i:nil="true"/>
+						<a:PostalCode>241000</a:PostalCode>
+						<a:RegionCode>32</a:RegionCode>
+						<a:StateRegistryCode i:nil="true"/>
+						<a:Street>Мира</a:Street>
+						<a:AddressType>Legal</a:AddressType>
+					</a:OrganizationAddress>
+					<a:OrganizationAddress>
+						<a:AddressId>2792</a:AddressId>
+						<a:AddressLocationType i:nil="true"/>
+						<a:Apartment>30</a:Apartment>
+						<a:Building>а</a:Building>
+						<a:City>Брянск</a:City>
+						<a:CountryCode>643</a:CountryCode>
+						<a:District i:nil="true"/>
+						<a:ForeignStreetAddress i:nil="true"/>
+						<a:House>30</a:House>
+						<a:IsForeign>false</a:IsForeign>
+						<a:Locality i:nil="true"/>
+						<a:PostOfficeBox i:nil="true"/>
+						<a:PostalCode>241000</a:PostalCode>
+						<a:RegionCode>32</a:RegionCode>
+						<a:StateRegistryCode i:nil="true"/>
+						<a:Street>Ленина</a:Street>
+						<a:AddressType>Mailing</a:AddressType>
+					</a:OrganizationAddress>
+				</a:Addresses>
+				<a:Bank>"ООО ПЧРБ"</a:Bank>
+				<a:Bik>044525300</a:Bik>
+				<a:BoxAddress>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</a:BoxAddress>
+				<a:ContactAuthType>Accept</a:ContactAuthType>
+				<a:CorrespondentAccount>30101810600000000311</a:CorrespondentAccount>
+				<a:CurrentAccount>30101810400000000456</a:CurrentAccount>
+				<a:EdiSubscriberStatus>
+					<a:Code>0</a:Code>
+					<a:Description>Не зарегистрирована как абонент EDI</a:Description>
+					<a:Name>NotRegistered</a:Name>
+				</a:EdiSubscriberStatus>
+				<a:ExchangeWithIndividualEnabled>false</a:ExchangeWithIndividualEnabled>
+				<a:Fax>89453131312</a:Fax>
+				<a:FeatureConfirmReceiptEnabled>false</a:FeatureConfirmReceiptEnabled>
+				<a:FirstName i:nil="true"/>
+				<a:Ifns>3221</a:Ifns>
+				<a:Inn>3221399519</a:Inn>
+				<a:InvoiceReglamentAccepted>true</a:InvoiceReglamentAccepted>
+				<a:IsForeignCompany>false</a:IsForeignCompany>
+				<a:IsJuridical>true</a:IsJuridical>
+				<a:Kpp>322101001</a:Kpp>
+				<a:LastName i:nil="true"/>
+				<a:LegalAddress>
+					<a:AddressId>2791</a:AddressId>
+					<a:AddressLocationType i:nil="true"/>
+					<a:Apartment>25</a:Apartment>
+					<a:Building>а</a:Building>
+					<a:City>Брянск</a:City>
+					<a:CountryCode>643</a:CountryCode>
+					<a:District i:nil="true"/>
+					<a:ForeignStreetAddress i:nil="true"/>
+					<a:House>25</a:House>
+					<a:IsForeign>false</a:IsForeign>
+					<a:Locality i:nil="true"/>
+					<a:PostOfficeBox i:nil="true"/>
+					<a:PostalCode>241000</a:PostalCode>
+					<a:RegionCode>32</a:RegionCode>
+					<a:StateRegistryCode i:nil="true"/>
+					<a:Street>Мира</a:Street>
+				</a:LegalAddress>
+				<a:LegalForm>ООО</a:LegalForm>
+				<a:LegalName>ПАО Озерный</a:LegalName>
+				<a:MailingAddress>
+					<a:AddressId>2792</a:AddressId>
+					<a:AddressLocationType i:nil="true"/>
+					<a:Apartment>30</a:Apartment>
+					<a:Building>а</a:Building>
+					<a:City>Брянск</a:City>
+					<a:CountryCode>643</a:CountryCode>
+					<a:District i:nil="true"/>
+					<a:ForeignStreetAddress i:nil="true"/>
+					<a:House>30</a:House>
+					<a:IsForeign>false</a:IsForeign>
+					<a:Locality i:nil="true"/>
+					<a:PostOfficeBox i:nil="true"/>
+					<a:PostalCode>241000</a:PostalCode>
+					<a:RegionCode>32</a:RegionCode>
+					<a:StateRegistryCode i:nil="true"/>
+					<a:Street>Ленина</a:Street>
+				</a:MailingAddress>
+				<a:MiddleName i:nil="true"/>
+				<a:Name>ПАО Озерный</a:Name>
+				<a:Ogrn>1013221399517</a:Ogrn>
+				<a:OperatorCode>2TS</a:OperatorCode>
+				<a:OperatorServiceName i:nil="true"/>
+				<a:OrganizationId>1478</a:OrganizationId>
+				<a:OrganizationStatus>Active</a:OrganizationStatus>
+				<a:OrganizationType>LegalEntity</a:OrganizationType>
+				<a:RoamingPackageRecipientId i:nil="true"/>
+				<a:ServiceCode>972c1daba81d412f8d6c5bbf9706224c</a:ServiceCode>
+				<a:ServiceReglamentAccepted>true</a:ServiceReglamentAccepted>
+				<a:State i:nil="true"/>
+				<a:StateRegistrationCert i:nil="true"/>
+				<a:Tel>89453131311</a:Tel>
+				<a:Version>0</a:Version>
+			</GetOrganizationByResult>
+		</GetOrganizationByResponse>
+	</s:Body>
+</s:Envelope>

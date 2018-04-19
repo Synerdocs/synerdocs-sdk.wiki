@@ -1,0 +1,8 @@
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+	<s:Body>
+		<CheckNeedToStatementOfInvoiceReglamentResponse xmlns="http://synerdocs.ru">
+			<!-- Отправка заявления об участии в ЭДО СФ не требуется -->
+			<CheckNeedToStatementOfInvoiceReglamentResult>false</CheckNeedToStatementOfInvoiceReglamentResult>
+		</CheckNeedToStatementOfInvoiceReglamentResponse>
+	</s:Body>
+</s:Envelope>

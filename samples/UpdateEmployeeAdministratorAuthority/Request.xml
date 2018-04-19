@@ -1,0 +1,15 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:UpdateEmployeeAdministratorAuthority>
+			<syn:credentials>
+				<mid:AuthToken>20d0587d-6378-4a48-bc2c-68d9fcc05232</mid:AuthToken>
+				<mid:BoxAddress>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</mid:BoxAddress>
+			</syn:credentials>
+			<syn:request>
+				<mid:EmployeeId>3488ad13-0c1d-4878-b63c-5d20c4d8f080</mid:EmployeeId>
+				<mid:IsAdmin>true</mid:IsAdmin>
+			</syn:request>
+		</syn:UpdateEmployeeAdministratorAuthority>
+	</soapenv:Body>
+</soapenv:Envelope>

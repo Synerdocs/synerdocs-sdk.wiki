@@ -1,0 +1,77 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:CreateCertificateIssueRequest>
+			<syn:authToken>124135d2-f8b9-45bb-b68c-88919fa856f1</syn:authToken>
+			<syn:boxId>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</syn:boxId>
+			<syn:request>
+				<mid:CloudProviderType>
+					<mid:Code>1</mid:Code>
+				</mid:CloudProviderType>
+				<mid:IntegrationProjectId>124135d2-f8b9-45bb-b68c-88919fa856f1</mid:IntegrationProjectId>
+				<mid:Organization>
+					<mid:Email>123test@test.test</mid:Email>
+					<mid:FullName>ПАО Озерный</mid:FullName>
+					<mid:Inn>3221399519</mid:Inn>
+					<mid:Kpp>322101001</mid:Kpp>
+					<mid:LegalAddress>
+						<mid:Apartment>25</mid:Apartment>
+						<mid:Building>а</mid:Building>
+						<mid:City>Брянск</mid:City>
+						<mid:House>25</mid:House>
+						<mid:PostalCode>241000</mid:PostalCode>
+						<mid:RegionCode>32</mid:RegionCode>
+						<mid:Street>Мира</mid:Street>
+					</mid:LegalAddress>
+					<!-- На этот номер будут приходить СМС для авторизации -->
+					<mid:MobilePhoneNumber>89508328198</mid:MobilePhoneNumber>
+					<mid:Ogrn>1126730103015</mid:Ogrn>
+					<!-- Значение из перечисления OrganizationType -->
+					<mid:OrganizationType>
+						<!-- 1 - Юридическое лицо -->
+						<mid:Code>1</mid:Code>
+					</mid:OrganizationType>
+					<mid:ShortName>ПАО Озерный</mid:ShortName>
+				</mid:Organization>
+				<mid:Representative>
+					<mid:BirthDate>23.11.1988</mid:BirthDate>
+					<mid:BirthPlace>с. Сигаево Сарапуского района Удмуртской АССР</mid:BirthPlace>
+					<mid:Citizenship>RUS</mid:Citizenship>
+					<mid:Email>3434@test.test</mid:Email>
+					<mid:FullName>
+						<mid:FirstName>Градский</mid:FirstName>
+						<mid:LastName>Владимир</mid:LastName>
+						<mid:MiddleName>Георгиевич</mid:MiddleName>
+					</mid:FullName>
+					<!-- Значение из перечисления Gender -->
+					<mid:Gender>
+						<!-- 1 - Мужской -->
+						<mid:Code>1</mid:Code>
+					</mid:Gender>
+					<mid:IdentityDocument>
+						<!-- Значение из перечисления IdentityDocumentType -->
+						<mid:IdentityDocumentType>
+							<!-- 21 - паспорт гражданина РФ -->
+							<mid:Code>21</mid:Code>
+						</mid:IdentityDocumentType>
+						<mid:IssueDate>2009-07-14T00:00:00.0000000</mid:IssueDate>
+						<mid:IssuedBy>отделом УФМС России по Удсуртской республике в Октябрьском р-не города Ижевска</mid:IssuedBy>
+						<mid:IssuerDepartmentCode>123-009</mid:IssuerDepartmentCode>
+						<mid:Number>9409</mid:Number>
+						<mid:Series>005463</mid:Series>
+					</mid:IdentityDocument>
+					<mid:Position>Генеральный директор</mid:Position>
+					<!-- Значение из перечисления SignQualificationType -->
+					<mid:SignQualification>
+						<!-- 3 - директор и бухгалтер -->
+						<mid:Code>3</mid:Code>
+					</mid:SignQualification>
+					<mid:Snils>96791645889</mid:Snils>
+				</mid:Representative>
+				<mid:RequestType>
+					<mid:Code>1</mid:Code>
+				</mid:RequestType>
+			</syn:request>
+		</syn:CreateCertificateIssueRequest>
+	</soapenv:Body>
+</soapenv:Envelope>

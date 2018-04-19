@@ -1,0 +1,282 @@
+Запрос:
+```xml
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:arr="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:RegisterSubscriber>
+			<syn:request>
+				<mid:Organization>
+					<mid:Addresses>
+						<mid:OrganizationAddress>
+							<mid:AddressId>1</mid:AddressId>
+							<mid:AddressLocationType>
+								<mid:Code>0</mid:Code>
+							</mid:AddressLocationType>
+							<mid:RegionCode>18</mid:RegionCode>
+							<mid:AddressType>Legal</mid:AddressType>
+						</mid:OrganizationAddress>
+					</mid:Addresses>
+					<mid:ContactAuthType>
+						<mid:Code>1</mid:Code>
+					</mid:ContactAuthType>
+					<mid:Ifns>1834</mid:Ifns>
+					<mid:Inn>0974121845</mid:Inn>
+					<mid:Kpp>268243735</mid:Kpp>
+					<mid:LegalName>Общество с ограниченной ответственностью "Ижица"</mid:LegalName>
+					<mid:Name>ООО "Ижица"</mid:Name>
+					<mid:Ogrn>9022630178771</mid:Ogrn>
+					<mid:OrganizationType>
+						<mid:Code>1</mid:Code>
+					</mid:OrganizationType>
+				</mid:Organization>
+				<mid:ServiceReglamentAccepted>true</mid:ServiceReglamentAccepted>
+				<mid:Users>
+					<mid:UserRegistrationData>
+						<mid:Email>tatata@d1s112d11125sd.ru</mid:Email>
+						<mid:FirstName>Валентин</mid:FirstName>
+						<mid:LastName>Страхолюдов</mid:LastName>
+						<mid:Login>FirstLastMiddle121</mid:Login>
+						<mid:MiddleName>Поликарпович</mid:MiddleName>
+						<mid:Certificate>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
+BDYEOgQ+BEAEPwQ+BEAEMARCBDgEMgQ9BD4EMwQ+ACAENAQ+BDoEQwQ8BDUEPQRCBD4EPgQxBD4E
+QAQ+BEIEMDFDMEEGA1UECR46BDMALgAgBBgENgQ1BDIEQQQ6ACAEPwQ1BEAALgAgBCEENQQyBDUE
+QAQ9BEsEOQAgBDQALgAgADYAMTEVMBMGA1UEBx4MBBgENgQ1BDIEQQQ6MTkwNwYDVQQIHjAAMQA4
+ACAEIwQ0BDwEQwRABEIEQQQ6BDAETwAgBCAENQRBBD8EQwQxBDsEOAQ6BDAxCzAJBgNVBAYTAlJV
+MSMwIQYJKoZIhvcNAQkBFhRzdXBwb3J0QHN5bmVyZG9jcy5ydTEaMBgGCCqFAwOBAwEBEgwwMDE4
+MzUwNTY4MDkxITAfBgNVBAoeGAQeBB4EHgAgBBQEGAQgBBUEGgQiBCMEHDE3MDUGA1UEAx4uBCME
+JgAgADEAIAQTBCMEJgAgAFMAeQBuAGUAcgBkAG8AYwBzACAAdABlAHMAdIICMDkwHQYDVR0OBBYE
+FA76B5FaZj8J0XMCMsmvvzu6eXb2MAgGBiqFAwICAwNBALx/IFy63GO3UhTVnu+6mvDmZfrGHaaz
+oFUQp1zY1yrSrGkGe1cwcUy2Uq3S4IVSTyDmCCOuUbibfUDiNrIq6RM=
+</mid:Certificate>
+						<mid:IsAdmin>true</mid:IsAdmin>
+						<mid:Password>DxB1gma3</mid:Password>
+						<mid:Position>Директор</mid:Position>
+					</mid:UserRegistrationData>
+				</mid:Users>
+			</syn:request>
+		</syn:RegisterSubscriber>
+	</soapenv:Body>
+</soapenv:Envelope>
+```
+
+Ответ:
+```xml
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+   <s:Body>
+      <RegisterSubscriberResponse xmlns="http://synerdocs.ru">
+         <RegisterSubscriberResult xmlns:a="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+            <a:Code>
+               <a:Code>0</a:Code>
+               <a:Description>Регистрация прошла успешно</a:Description>
+               <a:Name>Success</a:Name>
+            </a:Code>
+            <a:Result>
+               <a:Employees>
+                  <a:Employee>
+                     <a:AvailableDepartments>
+                        <a:AccessToDepartment>
+                           <a:Department>
+                              <a:AdditionalInfo>Вся организация</a:AdditionalInfo>
+                              <a:Code>0</a:Code>
+                              <a:Id>79920bb7-00dd-4b28-9dea-bef3ed2db071</a:Id>
+                              <a:Kpp>268243735</a:Kpp>
+                              <a:Name>Головное подразделение</a:Name>
+                              <a:ParentId i:nil="true"/>
+                              <a:IsDeleted>false</a:IsDeleted>
+                              <a:OrganizationBoxId>36978caf022f474b8f2a47d5a2cf1073@synerdocs.ru</a:OrganizationBoxId>
+                           </a:Department>
+                           <a:IsDeleted>false</a:IsDeleted>
+                           <a:IsEmployee>true</a:IsEmployee>
+                           <a:SubElementsAccess>false</a:SubElementsAccess>
+                        </a:AccessToDepartment>
+                     </a:AvailableDepartments>
+                     <a:Certificate>
+                        <a:CertificateId>0</a:CertificateId>
+                        <a:ExpiryDate>0001-01-01T00:00:00</a:ExpiryDate>
+                        <a:IsTest>false</a:IsTest>
+                        <a:IssuerName i:nil="true"/>
+                        <a:LegalPerson i:nil="true"/>
+                        <a:Login i:nil="true"/>
+                        <a:OrganizationId>0</a:OrganizationId>
+                        <a:PublicKey i:nil="true"/>
+                        <a:QualifiedCertificate>false</a:QualifiedCertificate>
+                        <a:Raw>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</a:Raw>
+                        <a:SerialNumber i:nil="true"/>
+                        <a:SignatureAlgorithm i:nil="true"/>
+                        <a:StartDate>0001-01-01T00:00:00</a:StartDate>
+                        <a:Thumbprint i:nil="true"/>
+                     </a:Certificate>
+                     <a:InvoiceReglamentAccepted>false</a:InvoiceReglamentAccepted>
+                     <a:IsAdmin>true</a:IsAdmin>
+                     <a:IsDeleted>false</a:IsDeleted>
+                     <a:OrganizationBoxId i:nil="true"/>
+                     <a:Position>Директор</a:Position>
+                     <a:User>
+                        <a:Comment i:nil="true"/>
+                        <a:Email>tatata@d1s112d11125sd.ru</a:Email>
+                        <a:FirstName>Валентин</a:FirstName>
+                        <a:LastName>Страхолюдов</a:LastName>
+                        <a:Login>FirstLastMiddle121</a:Login>
+                        <a:MiddleName>Поликарпович</a:MiddleName>
+                        <a:Phone i:nil="true"/>
+                        <a:Skype i:nil="true"/>
+                        <a:Snils i:nil="true"/>
+                        <a:TimeZone>Russian Standard Time</a:TimeZone>
+                     </a:User>
+                  </a:Employee>
+               </a:Employees>
+               <a:Organization>
+                  <a:Addresses>
+                     <a:OrganizationAddress>
+                        <a:AddressId>7210</a:AddressId>
+                        <a:AddressLocationType i:nil="true"/>
+                        <a:Apartment i:nil="true"/>
+                        <a:Building i:nil="true"/>
+                        <a:City i:nil="true"/>
+                        <a:CountryCode>643</a:CountryCode>
+                        <a:District i:nil="true"/>
+                        <a:ForeignStreetAddress i:nil="true"/>
+                        <a:House i:nil="true"/>
+                        <a:IsForeign>false</a:IsForeign>
+                        <a:Locality i:nil="true"/>
+                        <a:PostOfficeBox i:nil="true"/>
+                        <a:PostalCode i:nil="true"/>
+                        <a:RegionCode>18</a:RegionCode>
+                        <a:StateRegistryCode i:nil="true"/>
+                        <a:Street i:nil="true"/>
+                        <a:AddressType>Legal</a:AddressType>
+                     </a:OrganizationAddress>
+                     <a:OrganizationAddress>
+                        <a:AddressId>7211</a:AddressId>
+                        <a:AddressLocationType i:nil="true"/>
+                        <a:Apartment i:nil="true"/>
+                        <a:Building i:nil="true"/>
+                        <a:City i:nil="true"/>
+                        <a:CountryCode>643</a:CountryCode>
+                        <a:District i:nil="true"/>
+                        <a:ForeignStreetAddress i:nil="true"/>
+                        <a:House i:nil="true"/>
+                        <a:IsForeign>false</a:IsForeign>
+                        <a:Locality i:nil="true"/>
+                        <a:PostOfficeBox i:nil="true"/>
+                        <a:PostalCode i:nil="true"/>
+                        <a:RegionCode>18</a:RegionCode>
+                        <a:StateRegistryCode i:nil="true"/>
+                        <a:Street i:nil="true"/>
+                        <a:AddressType>Mailing</a:AddressType>
+                     </a:OrganizationAddress>
+                  </a:Addresses>
+                  <a:Bank i:nil="true"/>
+                  <a:Bik i:nil="true"/>
+                  <a:BoxAddress>36978caf022f474b8f2a47d5a2cf1073@synerdocs.ru</a:BoxAddress>
+                  <a:ContactAuthType>Manual</a:ContactAuthType>
+                  <a:CorrespondentAccount i:nil="true"/>
+                  <a:CurrentAccount i:nil="true"/>
+                  <a:EdiSubscriberStatus>
+                     <a:Code>0</a:Code>
+                     <a:Description>Не зарегистрирована как абонент EDI</a:Description>
+                     <a:Name>NotRegistered</a:Name>
+                  </a:EdiSubscriberStatus>
+                  <a:ExchangeWithIndividualEnabled>false</a:ExchangeWithIndividualEnabled>
+                  <a:Fax i:nil="true"/>
+                  <a:FeatureConfirmReceiptEnabled>false</a:FeatureConfirmReceiptEnabled>
+                  <a:FirstName i:nil="true"/>
+                  <a:Ifns>1834</a:Ifns>
+                  <a:Inn>0974121845</a:Inn>
+                  <a:InvoiceReglamentAccepted>true</a:InvoiceReglamentAccepted>
+                  <a:IsForeignCompany>false</a:IsForeignCompany>
+                  <a:IsJuridical>true</a:IsJuridical>
+                  <a:Kpp>268243735</a:Kpp>
+                  <a:LastName i:nil="true"/>
+                  <a:LegalAddress>
+                     <a:AddressId>7210</a:AddressId>
+                     <a:AddressLocationType i:nil="true"/>
+                     <a:Apartment i:nil="true"/>
+                     <a:Building i:nil="true"/>
+                     <a:City i:nil="true"/>
+                     <a:CountryCode>643</a:CountryCode>
+                     <a:District i:nil="true"/>
+                     <a:ForeignStreetAddress i:nil="true"/>
+                     <a:House i:nil="true"/>
+                     <a:IsForeign>false</a:IsForeign>
+                     <a:Locality i:nil="true"/>
+                     <a:PostOfficeBox i:nil="true"/>
+                     <a:PostalCode i:nil="true"/>
+                     <a:RegionCode>18</a:RegionCode>
+                     <a:StateRegistryCode i:nil="true"/>
+                     <a:Street i:nil="true"/>
+                  </a:LegalAddress>
+                  <a:LegalForm>ООО</a:LegalForm>
+                  <a:LegalName>Общество с ограниченной ответственностью "Ижица"</a:LegalName>
+                  <a:MailingAddress>
+                     <a:AddressId>7211</a:AddressId>
+                     <a:AddressLocationType i:nil="true"/>
+                     <a:Apartment i:nil="true"/>
+                     <a:Building i:nil="true"/>
+                     <a:City i:nil="true"/>
+                     <a:CountryCode>643</a:CountryCode>
+                     <a:District i:nil="true"/>
+                     <a:ForeignStreetAddress i:nil="true"/>
+                     <a:House i:nil="true"/>
+                     <a:IsForeign>false</a:IsForeign>
+                     <a:Locality i:nil="true"/>
+                     <a:PostOfficeBox i:nil="true"/>
+                     <a:PostalCode i:nil="true"/>
+                     <a:RegionCode>18</a:RegionCode>
+                     <a:StateRegistryCode i:nil="true"/>
+                     <a:Street i:nil="true"/>
+                  </a:MailingAddress>
+                  <a:MiddleName i:nil="true"/>
+                  <a:Name>ООО "Ижица"</a:Name>
+                  <a:Ogrn>9022630178771</a:Ogrn>
+                  <a:OperatorCode>2TS</a:OperatorCode>
+                  <a:OperatorServiceName i:nil="true"/>
+                  <a:OrganizationId>5152</a:OrganizationId>
+                  <a:OrganizationStatus>Active</a:OrganizationStatus>
+                  <a:OrganizationType>LegalEntity</a:OrganizationType>
+                  <a:RoamingPackageRecipientId i:nil="true"/>
+                  <a:ServiceCode>36978caf-022f-474b-8f2a-47d5a2cf1073</a:ServiceCode>
+                  <a:ServiceReglamentAccepted>true</a:ServiceReglamentAccepted>
+                  <a:State i:nil="true"/>
+                  <a:StateRegistrationCert i:nil="true"/>
+                  <a:Tel i:nil="true"/>
+                  <a:Version>0</a:Version>
+               </a:Organization>
+            </a:Result>
+            <a:ValidationResult i:nil="true"/>
+         </RegisterSubscriberResult>
+      </RegisterSubscriberResponse>
+   </s:Body>
+</s:Envelope>
+```

@@ -1,0 +1,68 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:arr="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:GenerateGeneralTransferBuyer>
+			<!--Optional:-->
+			<syn:authToken>3bb42806-c5b6-4e7c-b13c-82b8ad8e27a6</syn:authToken>
+			<!--Optional:-->
+			<syn:boxId>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</syn:boxId>
+			<!--Optional:-->
+			<syn:documentId>c86023d7-ab23-4401-b4fe-253ce7b5a6f9</syn:documentId>
+			<!--Optional:-->
+			<syn:model>
+				<mid:Drafter>
+					<mid:OrganizationName>ООО Звездный</mid:OrganizationName>
+				</mid:Drafter>
+				<mid:GoodsAcceptanceInfo>
+					<!--Optional:-->
+					<mid:Description>Товары приняты</mid:Description>
+				</mid:GoodsAcceptanceInfo>
+				<mid:Signers>
+					<!--Zero or more repetitions:-->
+					<mid:Signer>
+						<!--Optional:-->
+						<mid:AuthorityArea>
+							<!--Optional:-->
+							<mid:Code>2</mid:Code>
+							<!--Optional:-->
+						</mid:AuthorityArea>
+						<!--Optional:-->
+						<mid:AuthorityBase>Должностные обязанности</mid:AuthorityBase>
+						<!--Optional:-->
+						<mid:FullName>
+							<!--Optional:-->
+							<mid:FirstName>Владимир</mid:FirstName>
+							<!--Optional:-->
+							<mid:LastName>Градский</mid:LastName>
+							<!--Optional:-->
+							<mid:MiddleName>Георгиевич</mid:MiddleName>
+						</mid:FullName>
+						<!--Optional:-->
+						<mid:Inn>3221399519</mid:Inn>
+						<!--Optional:-->
+						<!--Optional:-->
+						<mid:OrganizationType>
+							<!--Optional:-->
+							<mid:Code>1</mid:Code>
+						</mid:OrganizationType>
+						<!--Optional:-->
+						<mid:Position>Заведующий складом</mid:Position>
+						<!--Optional:-->
+						<mid:SignerType>
+							<mid:Code>4</mid:Code>
+						</mid:SignerType>
+					</mid:Signer>
+				</mid:Signers>
+			</syn:model>
+			<!--Optional:-->
+			<syn:options>
+				<!--Optional:-->
+				<mid:RecipientBoxId>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</mid:RecipientBoxId>
+				<!--Optional:-->
+				<mid:SenderBoxId>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</mid:SenderBoxId>
+				<!--Optional:-->
+				<mid:ValidateContent>true</mid:ValidateContent>
+			</syn:options>
+		</syn:GenerateGeneralTransferBuyer>
+	</soapenv:Body>
+</soapenv:Envelope>

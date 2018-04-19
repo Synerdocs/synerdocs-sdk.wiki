@@ -1,0 +1,25 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:GetFlowDocumentInfo>
+			<syn:authToken>dc6ae6c2-c359-4016-94f8-032f7ccf96c7</syn:authToken>
+			<syn:boxId>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</syn:boxId>
+			<syn:documentId>33c28efd-18fc-4292-be08-e8208d3bcb0c</syn:documentId>
+			<!--Параметры являются опциональными-->
+			<syn:requestParams>
+				<mid:GetCard>true</mid:GetCard>
+				<mid:GetContent>true</mid:GetContent>
+				<mid:GetDocumentDeletionState>true</mid:GetDocumentDeletionState>
+				<mid:GetRelatedDocuments>true</mid:GetRelatedDocuments>
+				<mid:GetRevocationOffers>true</mid:GetRevocationOffers>
+				<mid:GetServiceDocuments>true</mid:GetServiceDocuments>
+				<mid:GetSigns>true</mid:GetSigns>
+				<!--Значение из перечисления DocumentFlowResultMode-->
+				<!--FullInfo - получать документооборот с информацией об организациях и подразделениях отправителя и получателя-->
+				<mid:FlowResult>FullInfo</mid:FlowResult>
+				<mid:GetEntries>true</mid:GetEntries>
+				<mid:GetRelatedUnsigned>true</mid:GetRelatedUnsigned>
+			</syn:requestParams>
+		</syn:GetFlowDocumentInfo>
+	</soapenv:Body>
+</soapenv:Envelope>

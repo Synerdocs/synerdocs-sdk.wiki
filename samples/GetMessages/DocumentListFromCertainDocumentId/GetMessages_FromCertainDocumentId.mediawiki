@@ -1,0 +1,829 @@
+Запрос:
+```xml
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:GetMessages>
+			<syn:authToken>68cc14ee-c4af-45dd-b197-9614dfe41462</syn:authToken>
+			<syn:afterMessageId>9f0405fb-d4e2-433d-8f08-c8d65ba0507b</syn:afterMessageId>
+			<syn:fromBox>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</syn:fromBox>
+			<!--<syn:toBox>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</syn:toBox>-->
+		</syn:GetMessages>
+	</soapenv:Body>
+</soapenv:Envelope>
+```
+
+Ответ:
+```xml
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+   <s:Body>
+      <GetMessagesResponse xmlns="http://synerdocs.ru">
+         <GetMessagesResult xmlns:a="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>9e243204-8f44-4cb1-bd01-f329aae32714</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>7ea4f55d25c94d7bb8637ce3aee8a218@synerdocs.ru</b:string>
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+                  <b:string>5bf52bd715fa4183a3dc0612d1c7ea58@synerdocs.ru</b:string>
+                  <b:string>d8b0a3769cde4a35b8fa59d1c41d7df5@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>7ea4f55d25c94d7bb8637ce3aee8a218@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>ce45be49-db3e-4247-b152-cf9a82ae394d</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>97fdbb8a-c028-4327-963b-7c5e27314f35</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>7324c110-a13e-4145-9155-563d2e282901</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>5d825caa-861f-47ab-b8ce-034a7287746c</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>a8bdfa62-c7b3-409e-b171-ac319f6f9ced</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>3784a15e-a7b6-426b-bda1-002e65b780c9</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>29dfb729-0be1-4a1a-a8bb-6d5e94345b8b</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>63002c65-7938-4efc-bfc4-f6929fe7ce3d</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>58efed25-ecb9-4d55-b84f-b582c39f74b2</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>96ad6fe9-1193-4431-ae05-02013ce29672</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>75943469-06ea-4640-b5cb-122d1a9c8c5e</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>1dfda257-aca0-46c5-a51f-6754470498cb</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>51656b2b-946d-49e7-b0f2-aa4252e63d2c</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>389f946b-7e2a-4607-b46b-ac9557b8dce3</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>9075481c-cb32-46db-9e76-9a2c2bce0de6</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>79cef7fa-deb6-4eac-89f3-8a1047cca0a7</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>7cc39559-e32a-4f1f-893e-34c0cf227705</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>16810805-c17b-48ba-b9b2-3d3ed428ccac</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>f7befcfd-e707-4192-9149-cc27557e21ad</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>c55a9ca4-ca16-49ca-bb67-22e89fad4178</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>c2a03b99-cd57-4434-8c33-8a360aea7813</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>ec765526-00af-44d4-821c-706b47758b11</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>89d22c53-b8f8-4a49-9124-9d5a3306d2cc</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>0bd3a0ab-f558-4f84-bdb0-189fdd90be8e</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>71a5bd9f-775a-4298-b735-f59e93bb2202</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>932227f6-4811-4530-bbb7-eddb20addde9</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>4c46e608-db9b-4bdd-b2d0-6364122bd2f6</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>49dc5c4f-bd24-451a-bd03-97305d77a713</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>2d986db4-2a90-46e3-96c7-fd48365273d3</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>09b0e4c1-609f-4d57-94b1-fb0002b2082a</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>9b972fe3-0567-4d81-a990-978dbead4fc7</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>6c4b257b-1301-4a74-9c0f-11b0584267f2</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>cef3bb76-9b0f-458c-87c6-1abca3574e5f</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>1ad9437a-d2a7-4ebd-a453-bc6c9b766103</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>c5beb724-4fb8-4b43-a50b-81dc24afc4bc</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>fc8b5947-fa90-4417-b261-b2879d783413</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>ce7ee2f1-0802-41a0-b7bc-00ad5d097c1b</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>99b18a26-4607-413b-9a7d-dc07645c1866</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>c8bce83a-7731-45f6-a27e-f9a7030f516d</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>023a9856-e02b-4210-bec7-37a763015e20</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>74714823-d102-4457-8671-b9321683e19a</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>4710fee8-4e09-4e9e-80bd-89a8e9932907</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>service@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>service@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>846fce2b-2171-4135-bffd-69ffa9cdd5a3</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>a01cc57b-6bca-4585-9e7a-9a9f59a56280</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>service@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>service@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>a4aed94f-6162-4ca1-b117-3d6b5d7e7c45</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>a5457200-bd8c-4d30-96f7-1a06e68a4433</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>da7d5140-76b1-437c-9269-5022f58e8e0d</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>beeef611-e312-4251-b13c-f71fa7501986</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>d8be297d-eb0a-41ae-a98f-c48147df3e62</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>2863eb0c-88c7-4b7d-b2f5-7c8156437cf9</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>service@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>service@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>4d3822a0-530e-475f-a146-fa34a4a4703d</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>service@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>service@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>d546ef52-b9ea-4f96-8cf9-4efd38631606</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>41dce25e-acaf-43a1-8671-c91aed73148d</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>f733c9f7-abcf-40a0-87d1-170f30c60f82</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>service@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>service@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>e622e575-13eb-49fa-841e-1f8831162b93</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>service@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>service@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>597b810f-9646-4db2-9d9a-dfeba7b13716</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>9f31fb56-56b5-44c3-81b0-8487130a08bb</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>6e842161-b820-4717-be48-d1bffe61a2d2</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>0683af7d-19d3-46eb-9774-e3b2c8c6ad62</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>fb20645f-d250-4f34-92b7-ec64c15084b9</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>46599842-8323-43dd-8aa4-69314ff6d05c</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>029c44ae-5a6b-4e0a-826d-2af826d04dea</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>036891e1-63bf-4021-aedb-a2b7c4a7bf87</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>91a6720d-9b1e-4291-947d-0405d28f741a</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>01e59702-d732-440c-9d08-8e7cbe811229</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>9f60630a-b732-45c8-936a-ab4a6ba767bd</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>69e09ae1-6747-48e7-b98f-d2194a09f036</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>ece13bcc-260d-4318-b76c-ee05970013ff</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>2f6b30c7-dc71-400e-9e4d-da158c810db2</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>6afaa2cb-538a-4bb1-88f2-129a7a9acd5d</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>60835c62-b824-471c-9496-a052678111bb</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>af834c51-8480-4b5a-8b44-bd47f8f2f4aa</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>3ea0461b-ae71-4049-8e3f-009b351e4161</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>11c823cc-2147-4a1d-b059-201315fe3c5f</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>46d6a5d1-1955-4669-85cf-5f16a87e1068</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>7118f452-0755-4668-9b4f-330475b384d9</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>dc0cc30c-8cc4-4597-a752-f7b205ce06d7</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>67dcb811-82b4-4e91-b589-97c11c8ab840</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>5f8da21b-9610-43f5-8832-fa34229cf6c9</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>8e5ba9ea-30d8-4fb6-a302-ac584df595e7</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>c78b5c1873e44d429f382033e888cb03@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>4232cdbd-0fda-4a88-8405-ed67f7b7f53d</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>directum@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>directum@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>30587119-361e-4b8b-b95b-48866ca6871a</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>44265e48c1e941e6b94f1e7aaa162064@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>44265e48c1e941e6b94f1e7aaa162064@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>5da92cd7-3a9f-400f-805f-3e573fe9b55f</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>service@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>service@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>d3d0a285-ccdd-4c35-864a-2c3b74d2f15a</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>44265e48c1e941e6b94f1e7aaa162064@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>44265e48c1e941e6b94f1e7aaa162064@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>d239312f-3d9a-4ce5-b936-9bc0331cbb33</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>service@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>service@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>68031e50-26e1-43a2-9d20-a1c72f122c0f</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>service@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>service@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>d27ad3c5-ae1c-415b-8749-f065764b2991</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>service@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>service@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>5f24da80-28d2-4815-a291-5f1559be3747</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>44265e48c1e941e6b94f1e7aaa162064@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>44265e48c1e941e6b94f1e7aaa162064@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>851ea1f2-023d-44c5-a16d-4b7b981deeb5</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>service@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>service@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>392f2c17-ae94-40f0-af1d-8b068ec7c9ed</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>service@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>service@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>b36cdc57-ed1f-4ffe-9fac-f1ae92692949</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>44265e48c1e941e6b94f1e7aaa162064@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>44265e48c1e941e6b94f1e7aaa162064@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>85c373e4-7831-42a4-9b56-924600466392</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>service@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>service@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>affbc056-1e23-4330-8cf7-26f14b359089</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>44265e48c1e941e6b94f1e7aaa162064@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>44265e48c1e941e6b94f1e7aaa162064@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>d4372309-8ddc-4e93-9858-66a8bc28aa95</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>service@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>service@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>ac19d9d1-0566-4190-84f2-a31f94909393</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>service@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>service@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>add5e566-9110-49e4-ac21-ac95a0059a86</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>44265e48c1e941e6b94f1e7aaa162064@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>44265e48c1e941e6b94f1e7aaa162064@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>6378afa3-ab92-4cee-8375-e682a511ccf7</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>44265e48c1e941e6b94f1e7aaa162064@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>44265e48c1e941e6b94f1e7aaa162064@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>03574dd1-e3dd-4b08-94e3-e67253170623</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>44265e48c1e941e6b94f1e7aaa162064@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>44265e48c1e941e6b94f1e7aaa162064@synerdocs.ru</a:To>
+            </a:MessageInfo>
+            <a:MessageInfo>
+               <a:From>a54d0950a7764ca7a79ad5a6c651fa6c@synerdocs.ru</a:From>
+               <a:Id>9d335709-0043-4aa8-a625-ef8c7475ef6e</a:Id>
+               <a:Recipients xmlns:b="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+                  <b:string>44265e48c1e941e6b94f1e7aaa162064@synerdocs.ru</b:string>
+               </a:Recipients>
+               <a:To>44265e48c1e941e6b94f1e7aaa162064@synerdocs.ru</a:To>
+            </a:MessageInfo>
+         </GetMessagesResult>
+      </GetMessagesResponse>
+   </s:Body>
+</s:Envelope>
+```
