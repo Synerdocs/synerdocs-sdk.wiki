@@ -1,0 +1,3 @@
+* [[RegisterSubscriber_IndividualAndUserWithSimpleSignature]]
+* [[RegisterSubscriber_LegalEntityAndCreateUser]]
+* [[RegisterSubscriber_LegalEntityAndCreateUserWithCertificate]]
