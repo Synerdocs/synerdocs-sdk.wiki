@@ -1,7 +1,0 @@
-<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
-   <s:Body>
-      <AcceptRegulationResponse xmlns="http://synerdocs.ru">
-         <AcceptRegulationResult>true</AcceptRegulationResult>
-      </AcceptRegulationResponse>
-   </s:Body>
-</s:Envelope>
