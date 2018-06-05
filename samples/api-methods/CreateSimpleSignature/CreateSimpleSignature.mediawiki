@@ -1,0 +1,2 @@
+* [[SimpleSignatureForDocumentContent]]
+* [[SimpleSignatureForIncomingDocument]]
