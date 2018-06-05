@@ -1,2 +1,2 @@
-* [[SimpleSignatureForDocumentContent]]
-* [[SimpleSignatureForIncomingDocument]]
+* [[CreateSimpleSignature_ForDocumentContent]]
+* [[CreateSimpleSignature_ForIncomingDocument]]

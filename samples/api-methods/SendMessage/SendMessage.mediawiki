@@ -1,0 +1,4 @@
+* [[SendMessage_RevocationOffer]]
+* [[SendMessage_ForIncomingDocument]]
+* [[SendMessage_SimpleSignatureForIncomingDocument]]
+* [[SendMessage_UntypedDocumentWithSignature]]

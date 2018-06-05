@@ -1,0 +1,3 @@
+* [[GetCertificateIssueShortInfo_Created]]
+* [[GetCertificateIssueShortInfo_IssueCreated]]
+* [[GetCertificateIssueShortInfo_IssuedButUserNotCreated]]
