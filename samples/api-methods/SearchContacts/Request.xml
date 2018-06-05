@@ -1,0 +1,25 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel">
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:SearchContacts>
+			<syn:authToken>eaa29644-807c-462a-9d39-3acabe3aec65</syn:authToken>
+			<syn:contactSearchOptions>
+				<!--Значение из перечисления ContactStatus-->
+				<!--Active - Действующий. Доступен для обмена. Абонент, который есть в вашем списке-->
+				<!--Опциональный параметр. Значение по умолчанию - отсутствует, т.е. возвращаются все абоненты вне зависимсоти от статуса и наличия в списке контрагентов, даже те, которые просто доступны для обмена, но не было ни одного обмена с ними или получено/отправлено приглашение-->
+				<mid:ContactStatus>Active</mid:ContactStatus>
+				<!-- Начиная с какого подходящего элемента нужно вернуть список -->
+				<!-- Отсчет ведется от 0-->
+				<!--Опциональный параметр. По умочанию список возвращается с нулевого элемента-->
+				<mid:From>4</mid:From>
+				<!-- Сколько подходящих записей возвращать  -->
+				<!--Опциональный параметр. По умочанию возвращается один элемент-->
+				<mid:Max>3</mid:Max>
+				<!--ИД организации в сервисе, в чьем списке контактов происходит поиск-->
+				<!--Пользователь, для которого получен authToken, должен иметь доступ к организации-->
+				<!--Может быть получен, например, с помощью GetBoxes как BoxInfo[].OrganizationId-->
+				<mid:OrganizationId>1440</mid:OrganizationId>
+			</syn:contactSearchOptions>
+		</syn:SearchContacts>
+	</soapenv:Body>
+</soapenv:Envelope>
