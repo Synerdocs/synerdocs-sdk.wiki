@@ -32,7 +32,6 @@
                <a:Address>OOO__Vaildbierriz__7721546864_123456789@synerdocs.ru</a:Address>
                <a:Inn>7721546864</a:Inn>
                <a:InvoiceReglamentAccepted>true</a:InvoiceReglamentAccepted>
-ф
                <a:InvoiceUserReglamentAccepted>false</a:InvoiceUserReglamentAccepted>
                <a:Kpp>997750001</a:Kpp>
                <a:Name>ООО "Вайлдберриз"</a:Name>
