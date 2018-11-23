@@ -1507,7 +1507,6 @@ T0Y=</mid:Content>
 							<mid:Code>0</mid:Code>
 						</mid:DocumentTypeEnum>
 						<mid:FileName>test.pdf</mid:FileName>
-						<mid:FromBoxId>?</mid:FromBoxId>
 						<mid:Id>d3c4454b-0484-4422-a016-daad96ec9cd0</mid:Id>
 						<mid:Name>test</mid:Name>
 						<mid:NeedSign>true</mid:NeedSign>
