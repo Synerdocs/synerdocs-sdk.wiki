@@ -1,3 +1,5 @@
+Метод используется для добавления подразделения в организацию, подробнее см. [Управление организационной структурой](Управление-организационной-структурой)
+
 Запрос:
 ```xml
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel">
