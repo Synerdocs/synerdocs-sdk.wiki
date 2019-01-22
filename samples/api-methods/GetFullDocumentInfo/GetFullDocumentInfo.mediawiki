@@ -1,2 +1,6 @@
-* [[GetFullDocumentInfo_ForRevocationOffer]]
-* [[GetFullDocumentInfo_ForRevokedDocument]]
+Получить полную информацию о:
+* [[GetFullDocumentInfo_AboutUntypedDocumentWithSeveralSigns]] - неформализованном документе с несколькими ЭП отправителя;
+* [[GetFullDocumentInfo_AboutGeneralTransferSellerWithSeveralSigns]] - титуле Продавца УПД с несколькими ЭП;
+* [[GetFullDocumentInfo_AboutGeneralTransferByuerWithSeveralSigns]] - титуле Покупателя УПД с несколькими ЭП;
+* [[GetFullDocumentInfo_AboutRevocationOffer]] - документе типа "Соглашение об аннулировании";
+* [[GetFullDocumentInfo_AboutRevokedDocument]] - отозванном документе.
