@@ -1,6 +1,7 @@
 Отправка документов:
 * [[SendMessage_UntypedDocumentWithSignature]]
 * [[SendMessage_UntypedDocumentWithSeveralSignature]]
+* [[SendMessage_UntypedDocumentWithSeveralSignatureAndSimpleSignature]]
 * [[SendMessage_FormalizedDocumentWithSeveralSignature]]
 * [[SendMessage_UntypedDocumentWithSimpleSignature]]
 
