@@ -1,5 +1,6 @@
 * [[AcceptRegulation]]
 * [[AddOrganizationStructureElement]]
+* [[Authenticate]]
 * [[CheckNeedToStatementOfInvoiceReglament]]
 * [[CreateCertificateIssueRequest]]
 * [[CreateCertificateIssueRequestFromFile]]
