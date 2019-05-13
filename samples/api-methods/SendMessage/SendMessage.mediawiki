@@ -1,9 +1,14 @@
 Отправка документов:
-* [[SendMessage_UntypedDocumentWithSignature]]
-* [[SendMessage_UntypedDocumentWithSeveralSignature]]
-* [[SendMessage_UntypedDocumentWithSeveralSignatureAndSimpleSignature]]
-* [[SendMessage_FormalizedDocumentWithSeveralSignature]]
-* [[SendMessage_UntypedDocumentWithSimpleSignature]]
+* Отправка неформализованных документов:
+** [[SendMessage_UntypedDocumentWithSignature]]
+** [[SendMessage_UntypedDocumentWithSeveralSignature]]
+** [[SendMessage_UntypedDocumentWithSeveralSignatureAndSimpleSignature]]
+** [[SendMessage_UntypedDocumentWithSimpleSignature]]
+* Отправка УПД:
+** [[SendMessage_FormalizedDocumentWithSeveralSignature]]
+* Отправка ТрН:
+** [[SendMessage_ConsignorTitleWithSignature]]
+
 
 Подписание входящих документов:
 * [[SendMessage_SingleSignatureForIncomingDocument]]
