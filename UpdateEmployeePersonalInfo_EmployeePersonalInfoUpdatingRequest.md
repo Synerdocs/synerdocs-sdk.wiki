@@ -10,7 +10,8 @@
         <d4p1:BoxAddress>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</d4p1:BoxAddress>
       </credentials>
       <request xmlns:d4p1="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance" i:type="d4p1:EmployeePersonalInfoUpdatingRequest">
-        <d4p1:Position>Специалист по ЗИ</d4p1:Position>
+    <!--Если тот или иной реквизит не будет указан, то в случае обязательных для оказания реквизитов вы получите ошибку, а в случае опциональных - они будут удалены-->
+<d4p1:Position>Специалист по ЗИ</d4p1:Position>
         <d4p1:User>
           <d4p1:Email>gra1_vs@ozero.ltd.ooo.ru</d4p1:Email>
           <d4p1:FirstName>Владимир</d4p1:FirstName>
