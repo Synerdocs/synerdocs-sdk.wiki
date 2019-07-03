@@ -5,13 +5,13 @@
   <s:Body>
     <UpdateEmployeePersonalInfo xmlns="http://synerdocs.ru">
       <credentials xmlns:d4p1="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+        <!--Пользователь, который инициирует обновление реквизитов сотрудника организации, должен обладать правами администратора организации-->
         <d4p1:AuthToken>5b2938c2-f5b0-40c2-b52a-2057c3146605</d4p1:AuthToken>
         <d4p1:BoxAddress>972c1daba81d412f8d6c5bbf9706224c@synerdocs.ru</d4p1:BoxAddress>
       </credentials>
       <request xmlns:d4p1="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance" i:type="d4p1:EmployeePersonalInfoUpdatingRequest">
         <d4p1:Position>Специалист по ЗИ</d4p1:Position>
         <d4p1:User>
-          <d4p1:Comment i:nil="true" />
           <d4p1:Email>gra1_vs@ozero.ltd.ooo.ru</d4p1:Email>
           <d4p1:FirstName>Владимир</d4p1:FirstName>
           <d4p1:LastName>Градский</d4p1:LastName>
@@ -19,7 +19,6 @@
           <!--Номер телефона и СНИЛС обязательны, если сотруднику будет доступно подписание простой ЭП от имени организации-->
           <d4p1:Phone>89508328199</d4p1:Phone>
           <d4p1:Snils>96791645889</d4p1:Snils>
-          <d4p1:TimeZone i:nil="true" />
         </d4p1:User>
         <d4p1:EmployeeId>3488ad13-0c1d-4878-b63c-5d20c4d8f080</d4p1:EmployeeId>
       </request>
