@@ -1,2 +1,3 @@
+* [[GetFlowDocumentInfo_MimimalForOutgoingUnsignedDocument]]
 * [[GetFlowDocumentInfo_Mimimal]]
 * [[GetFlowDocumentInfo_AllOptions]]
