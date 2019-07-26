@@ -1,2 +1,2 @@
-[[Authenticate_WithoutApplicationId|Authenticate_WithoutApplicationId]]
-[[Authenticate_WithApplicationId|Authenticate_WithApplicationId]]
+* [[Authenticate_WithoutApplicationId|Authenticate_WithoutApplicationId]]
+* [[Authenticate_WithApplicationId|Authenticate_WithApplicationId]]
