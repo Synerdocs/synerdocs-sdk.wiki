@@ -77,8 +77,7 @@ MSMwIQYJKoZIhvcNAQkBFhRzdXBwb3J0QHN5bmVyZG9jcy5ydTEaMBgGCCqFAwOBAwEBEgwwMDE4
 MzUwNTY4MDkxITAfBgNVBAoeGAQeBB4EHgAgBBQEGAQgBBUEGgQiBCMEHDE3MDUGA1UEAx4uBCME
 JgAgADEAIAQTBCMEJgAgAFMAeQBuAGUAcgBkAG8AYwBzACAAdABlAHMAdIICMDkwHQYDVR0OBBYE
 FA76B5FaZj8J0XMCMsmvvzu6eXb2MAgGBiqFAwICAwNBALx/IFy63GO3UhTVnu+6mvDmZfrGHaaz
-oFUQp1zY1yrSrGkGe1cwcUy2Uq3S4IVSTyDmCCOuUbibfUDiNrIq6RM=
-</mid:Certificate>						
+oFUQp1zY1yrSrGkGe1cwcUy2Uq3S4IVSTyDmCCOuUbibfUDiNrIq6RM=</mid:Certificate>						
 						<mid:IsAdmin>true</mid:IsAdmin>
 						<mid:Password>DxB1gma3</mid:Password>
 						<mid:Position>Директор</mid:Position>
