@@ -7,7 +7,7 @@
 Создание простой ЭП реализовано за счет метода [[CreateSimpleSignature]]. Метод вернет реквизиты и контент простой ЭП.
 Подписание документа простой ЭП аналогично подписанию документа КЭП, т.е.:
 
-* Подписание исходящего документа происходит при вызове метода [[SendMessage|SendMessage_UntypedDocumentWithSimpleSignature]], т.е. происходит отправка документа и простой ЭП, которая была для него создана с помощью метода [[CreateSimpleSignature|CreateSimpleSignature_ForDocumentContent]]. При этом для документа создается ПЭП путем отправки контента документа.
+* Подписание исходящего документа происходит при вызове метода [[SendMessage_UntypedDocumentWithSimpleSignature|SendMessage]], т.е. происходит отправка документа и простой ЭП, которая была для него создана с помощью метода [[CreateSimpleSignature_ForDocumentContent|CreateSimpleSignature]]. При этом для документа создается ПЭП путем отправки контента документа.
  Обратите внимание, что при отправке документа и ПЭП достаточно передавать только контент ПЭП, который вернется в свойстве Signature.Raw при вызове [[CreateSimpleSignature]].
 
-* Подписание входящего документа также происходит с помощью метода [[SendMessage|SendMessage_SimpleSignatureForIncomingDocument]]. В данном случае простая ЭП может быть создана с помощью передачи ИД документа при вызове метода [[CreateSimpleSignature|CreateSimpleSignature_ForIncomingDocument]].
+* Подписание входящего документа также происходит с помощью метода [[SendMessage_SimpleSignatureForIncomingDocument|SendMessage]]. В данном случае простая ЭП может быть создана с помощью передачи ИД документа при вызове метода [[CreateSimpleSignature_ForIncomingDocument|CreateSimpleSignature]].
