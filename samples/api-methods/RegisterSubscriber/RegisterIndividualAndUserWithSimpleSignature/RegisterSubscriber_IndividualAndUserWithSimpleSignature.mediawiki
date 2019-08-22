@@ -7,8 +7,7 @@
 			<syn:request>
 				<mid:Organization>
 					<mid:Addresses>
-						<mid:OrganizationAddress>
-							<mid:AddressId>1</mid:AddressId>
+						<mid:OrganizationAddress>							
 							<mid:AddressLocationType>
 								<mid:Code>0</mid:Code>
 							</mid:AddressLocationType>
@@ -30,7 +29,7 @@
 				</mid:Organization>
 				<mid:ServiceReglamentAccepted>true</mid:ServiceReglamentAccepted>
 				<mid:Users>
-					<mid:UserRegistrationData>
+					<mid:UserRegistrationData>                                                
 						<mid:Email>tatata@d1s11221d121125sd.ru</mid:Email>
 						<mid:FirstName>Валентин</mid:FirstName>
 						<mid:LastName>Страхолюдов</mid:LastName>
