@@ -1,1 +1,2 @@
 * [[CreateCertificateIssueRequest_LegalEntity]]
+* [[CreateCertificateIssueRequest_IndividualEntrepreneur]]
