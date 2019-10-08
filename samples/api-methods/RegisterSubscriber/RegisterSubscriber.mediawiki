@@ -1,5 +1,6 @@
 * [[RegisterSubscriber_LegalEntityAndCreateUserWithCertificate]]
 * [[RegisterSubscriber_LegalEntityAndCreateUser]]
+* [[RegisterSubscriber_LegalEntityAndCreateUserWithNoEmailNotification]]
 * [[RegisterSubscriber_IndividualAndUserWithCertificate]]
 * [[RegisterSubscriber_IndividualAndUserWithSimpleSignature]]
 
