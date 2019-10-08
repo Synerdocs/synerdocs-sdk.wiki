@@ -42,3 +42,31 @@
 		</syn:UpdateSetting>
 	</soapenv:Body>
 </soapenv:Envelope>
+```
+
+Ответ
+```xml
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+   <s:Body>
+      <UpdateSettingResponse xmlns="http://synerdocs.ru">
+         <UpdateSettingResult xmlns:a="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+            <a:Status>
+               <a:Code>0</a:Code>
+               <a:Description>Операция выполнена успешно</a:Description>
+               <a:Name>Success</a:Name>
+            </a:Status>
+            <a:ValidationResult>
+               <a:Fields/>
+               <a:Messages/>
+               <a:Name i:nil="true"/>
+               <a:Status>
+                  <a:Code>0</a:Code>
+                  <a:Description>Успешная проверка</a:Description>
+                  <a:Name>Success</a:Name>
+               </a:Status>
+            </a:ValidationResult>
+         </UpdateSettingResult>
+      </UpdateSettingResponse>
+   </s:Body>
+</s:Envelope>
+```
