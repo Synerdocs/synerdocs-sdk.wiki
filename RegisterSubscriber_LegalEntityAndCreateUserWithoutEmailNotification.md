@@ -9,7 +9,6 @@
 				<mid:Organization>
 					<mid:Addresses>
 						<mid:OrganizationAddress>
-							<mid:AddressId>1</mid:AddressId>
 							<mid:AddressLocationType>
 								<mid:Code>0</mid:Code>
 							</mid:AddressLocationType>
