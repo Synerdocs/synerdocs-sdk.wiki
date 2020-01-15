@@ -6,11 +6,12 @@
 ** [[SendMessage_UntypedDocumentWithSimpleSignature]]
 * Отправка УПД:
 ** [[SendMessage_FormalizedDocumentWithSeveralSignature]]
-* Отправка ТрН:
+* Отправка титулов ТрН:
 ** [[SendMessage_ConsignorTitleWithSignature]]
 ** [[SendMessage_ConsignorTitleWithSignatureV2]]
 ** [[SendMessage_CargoReceivedTitle]]
 ** [[SendMessage_ConsigneeTitle]]
+** [[SendMessage_CargoDeliveredTitle]]
 
 
 Подписание входящих документов:
