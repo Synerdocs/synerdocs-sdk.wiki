@@ -1,3 +1,4 @@
 * [[GetFlowDocumentInfo_MimimalForOutgoingUnsignedDocument]]
+* [[GetFlowDocumentInfo_MinimalForTransportWaybill]]
 * [[GetFlowDocumentInfo_Mimimal]]
 * [[GetFlowDocumentInfo_AllOptions]]
