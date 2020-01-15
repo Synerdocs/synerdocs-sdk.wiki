@@ -73,7 +73,7 @@
 								<mid:Code>30</mid:Code>
 							</mid:DocumentType>
 						</mid:DocumentTypeInfo>
-						<!--Наименование файла докмуента, может быть скопировано из метода генерации титула-->
+						<!--Наименование файла документа, может быть скопировано из метода генерации титула-->
 						<mid:FileName>TN_GRUZOTPR_20200113_3d0fd047-48f8-487a-a58c-a09f66d8f2f8.xml</mid:FileName>
 						<!--ИД документа. После успешной отправки документа ему будет присвоен идентификатор в сервсие, по которому будет осуществляться работа с документом-->
 						<mid:Id>51f8-497a-158c-a09f66d8f2f1</mid:Id>
@@ -229,7 +229,7 @@ dioPkYeH7WW3m7r69fWzc4dAAAAAAAAA</mid:Raw>
                <a:LocalServerId>
                   <!--ИД документа, который был указан при отправке-->
                   <a:LocalId>51f8-497a-158c-a09f66d8f2f1</a:LocalId>
-                  <!--ИД документа, который был присвоен в севрисе-->
+                  <!--ИД документа, который был присвоен в сервисе-->
                   <a:ServiceId>8500bdd5-b975-481b-aae6-55460da36777</a:ServiceId>
                </a:LocalServerId>
             </a:DocumentIds>
@@ -240,7 +240,7 @@ dioPkYeH7WW3m7r69fWzc4dAAAAAAAAA</mid:Raw>
                <a:LocalServerId>
                   <!--ИД ЭП, который был указан при отправке-->
                   <a:LocalId>78f1-427a-158c-a09f66d8f5f8</a:LocalId>
-                  <!--ИД ЭП, который был присвоен в севрисе-->
+                  <!--ИД ЭП, который был присвоен в сервисе-->
                   <a:ServiceId>7c0a251f-6d66-4b63-b87f-09b4951662e6</a:ServiceId>
                </a:LocalServerId>
             </a:SignIds>
