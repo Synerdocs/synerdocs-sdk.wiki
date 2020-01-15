@@ -12,6 +12,7 @@
 ** [[SendMessage_CargoReceivedTitle]]
 ** [[SendMessage_ConsigneeTitle]]
 ** [[SendMessage_CargoDeliveredTitle]]
+** [[SendMessage_CarrierTitle]]
 
 
 Подписание входящих документов:
