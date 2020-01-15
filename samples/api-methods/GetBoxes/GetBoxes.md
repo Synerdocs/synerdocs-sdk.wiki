@@ -4,6 +4,7 @@
    <soapenv:Header/>
    <soapenv:Body>
       <syn:GetBoxes>
+         <!--Используем токен полученный методом Authenticate-->
          <syn:authToken>918706f7-f125-4c71-88e8-1305310ed6c3</syn:authToken>
       </syn:GetBoxes>
    </soapenv:Body>
