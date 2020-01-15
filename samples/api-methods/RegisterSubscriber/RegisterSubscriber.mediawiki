@@ -1,7 +1,7 @@
 * [[RegisterSubscriber_LegalEntityAndCreateUserWithCertificate]]
 * [[RegisterSubscriber_LegalEntityAndCreateUser]]
 * [[RegisterSubscriber_LegalEntityAndCreateUserWithoutEmailNotification]]
-* [[RegisterSubscriber_IndividualAndUserWithPromoCodeAndSimpleSignature]]
+* [[RegisterSubscriber_LegalEntityAndUserWithPromoCodeAndWithoutEmailNotification]]
 * [[RegisterSubscriber_IndividualAndUserWithCertificate]]
 * [[RegisterSubscriber_IndividualAndUserWithSimpleSignature]]
 
