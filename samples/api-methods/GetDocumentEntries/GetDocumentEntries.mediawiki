@@ -1,3 +1,4 @@
 * [[GetDocumentEntries_IncomingDocuments]]
 * [[GetDocumentEntries_WaitingForSign]]
 * [[GetDocumentEntries_SignRejected]]
+* [[GetDocumentEntries_WaitingForCargoReceptionAndWaitingForCargoDelivery]]
