@@ -9,6 +9,7 @@
 * Отправка ТрН:
 ** [[SendMessage_ConsignorTitleWithSignature]]
 ** [[SendMessage_ConsignorTitleWithSignatureV2]]
+** [[SendMessage_TransportWaybillCargoReceivedTitle]]
 
 
 Подписание входящих документов:
