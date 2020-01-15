@@ -3,3 +3,5 @@
 
 Либо сведения о реквизитах участников, могут быть заполнены "вручную":
 [[GenerateTransportWaybillConsignorTitle_WithoutAutoFill]]
+
+Другой пример использования [[GenerateTransportWaybillConsignorTitle_WithoutAutoFillv2]]
