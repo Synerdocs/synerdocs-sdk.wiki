@@ -4,6 +4,7 @@
 ** [[SendMessage_UntypedDocumentWithSeveralSignature]]
 ** [[SendMessage_UntypedDocumentWithSeveralSignatureAndSimpleSignature]]
 ** [[SendMessage_UntypedDocumentWithSimpleSignature]]
+** [[SendMessage_UntypedDocumentWithSimpleSignatureInOwnOrganization]]
 * Отправка УПД:
 ** [[SendMessage_FormalizedDocumentWithSeveralSignature]]
 * Отправка титулов ТрН:
