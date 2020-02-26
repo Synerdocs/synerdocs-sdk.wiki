@@ -14,6 +14,7 @@
 * [[GenerateAmendmentRequest]]
 * [[GenerateGeneralTransferBuyer]]
 * [[GenerateGeneralTransferCorrectionBuyer]]
+* [[GenerateGeneralTransferSellerV2]]
 * [[GenerateInvoiceAmendmentRequest]]
 * [[GenerateRevocationOffer]]
 * [[GenerateStatementOfInvoiceReglament]]
