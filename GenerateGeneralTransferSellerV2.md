@@ -2,151 +2,151 @@
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:arr="http://schemas.microsoft.com/2003/10/Serialization/Arrays" xmlns:mid1="http://schemas.datacontract.org/2004/07/Midway.ObjectModel.Common">
-   <soapenv:Header/>
-   <soapenv:Body>
-      <syn:GenerateGeneralTransferSellerV2>
-         <syn:credentials>
-            <mid:AuthToken>d9665375-9c2e-4a23-85cd-dbc4a74bf303</mid:AuthToken>
-         </syn:credentials>
-         <syn:request>
-            <mid:Model>
-               <mid:Buyers>
-                  <mid:Contragent>
-                     <mid:Inn>1123291976</mid:Inn>
-                     <mid:Kpp>182244157</mid:Kpp>
-                     <mid:OrganizationName>Публичное Акционерное Общество "Ботинок"</mid:OrganizationName>           
-                     <mid:Address>                     
-                        <!--Указываем тип адреса - Адрес в РФ-->
-                        <mid:AddressLocationType>
-                           <mid:Code>0</mid:Code>						
-                        </mid:AddressLocationType>
-                        <mid:PostalCode>630001</mid:PostalCode>
-                        <!--При указании адреса код региона - обязательно к заполнению-->
-                        <mid:RegionCode>54</mid:RegionCode>                        
-                        <mid:Street>Красный проспект</mid:Street>
-                     </mid:Address>                     
-                     <mid:OrganizationType>                     
-                        <!--Тип организации, 1- ЮЛ -->
-                        <mid:Code>1</mid:Code>                        
-                     </mid:OrganizationType>
-                  </mid:Contragent>
-               </mid:Buyers>
-			<!--Заполнение ГО и ГП, если есть необходимость -->
-			<mid:Consignees/>        		
-         	     <mid:Consignors/>        		
-               <mid:CreatedDate>2020-02-25T10:46:47</mid:CreatedDate>
-               <!--Валюта в документе - обязательное поле-->
-               <mid:Currency>               
-                  <mid:Currency>            
-                     <mid:Code>643</mid:Code>					 
-                  </mid:Currency>
-               </mid:Currency>
-               <!--Составитель документа - обязательное поле-->
-               <mid:Drafter>
-                  <mid:OrganizationName>ПАО "Коньки"</mid:OrganizationName>                            
-               </mid:Drafter>
-               <!--Функция УПД. 1 - СЧФДОП-->
-               <mid:ExecutedFunction>
-                  <mid:Code>1</mid:Code>				  
-               </mid:ExecutedFunction>            
-               <mid:GeneralTransferArea>
-                  <mid:Items>
-                     <mid:GeneralTransferItemV2>
-                        <mid:GrossAmount>1200</mid:GrossAmount>
-                        <mid:NetAmount>1000</mid:NetAmount>
-                        <mid:Price>100</mid:Price>
-                        <mid:Quantity>10</mid:Quantity>
-                        <mid:UnitOfMeasure>
-                           <mid:Code>796</mid:Code>
-                        </mid:UnitOfMeasure>
-                        <mid:VatAmount>
-                           <mid:Amount>200</mid:Amount>
-                           <mid:VatAmountType>
-                              <mid:Code>1</mid:Code>
-                           </mid:VatAmountType>
-                        </mid:VatAmount>
-                        <!--Налоговая ставка 3 - 20%-->
-                        <mid:VatRate>
-                           <mid:Code>3</mid:Code>                           
-                        </mid:VatRate>
-                        <mid:Name>Услуги по перевозке груза из Республика Мордовия, г Рузаевка, ул Заводская 1-я в Самарская область, г Похвистнево, ул Кооперативная, заказ №27701</mid:Name>
-                        <mid:Number>1</mid:Number>
-                     </mid:GeneralTransferItemV2>
-                  </mid:Items>
-                  <mid:Total>
-                     <!--Всего по документу-->
-                     <mid:GrossAmount>1200</mid:GrossAmount>
-                     <mid:NetAmount>1000</mid:NetAmount>
-                      <mid:VatAmount>
-                        <mid:Amount>200</mid:Amount>
-                        <mid:VatAmountType>
-                           <mid:Code>1</mid:Code>
-                        </mid:VatAmountType>
-				</mid:VatAmount>
-				 <mid:Quantity>10</mid:Quantity>
-                  </mid:Total>
-               </mid:GeneralTransferArea>
-               <mid:Sellers>
-                  <mid:Contragent>          
-                     <mid:Inn>1535027572</mid:Inn>
-                     <mid:Kpp>843301745</mid:Kpp>
-                     <mid:OrganizationName>Публичное акционерное общество "Коньки"</mid:OrganizationName>       
-                     <mid:OrganizationType>
-                        <mid:Code>1</mid:Code>
-                     </mid:OrganizationType>
-                     <mid:ShortName>ПАО "Коньки"</mid:ShortName>
-                  </mid:Contragent>
-               </mid:Sellers>
-               <!--Дата и номер документа-->
-               <mid:ShortInfo>
-                  <mid:Date>2020-02-25T10:46:47</mid:Date>
-                  <mid:Number>123</mid:Number>    	             
-               </mid:ShortInfo>
-               <!-- Заполнение подписанта - обязательный узел в УПД -->
-               <mid:Signers>
-                  <mid:Signer>
-                     <mid:AuthorityArea>
-                        <mid:Code>1</mid:Code>
-                     </mid:AuthorityArea>
-                     <mid:AuthorityBase>Согласно доверенности</mid:AuthorityBase>
-                     <mid:FullName>
-                        <mid:FirstName>Подписантов</mid:FirstName>
-                        <mid:LastName>Подписант</mid:LastName>
-                     </mid:FullName>
-                     <mid:Inn>1535027572</mid:Inn>
-                     <mid:OrganizationName>ПАО Коньки</mid:OrganizationName>
-                     <mid:OrganizationType>
-                        <mid:Code>1</mid:Code>
-                     </mid:OrganizationType>
-                     <mid:Position>Директор</mid:Position>
-                     <mid:SignerType>
-                        <mid:Code>1</mid:Code>
-                     </mid:SignerType>                      
-                  </mid:Signer>
-               </mid:Signers>
-    			<mid:TransferArea>
-                  <!--Необходимо заполнять "Содержание операции" и "Основание отгрузки товаров..." согласно 820 приказу -->
-                  <mid:BasisDocuments>
-                     <mid:BasisDocument>
-                        <mid:Name>Без документа-основания</mid:Name>
-                        <!--Если документ-основание есть, то необходимо заполнить в том числе дату документа-->                        
-                     </mid:BasisDocument>
-                  </mid:BasisDocuments>                  
-                  <mid:TransferData>
-                     <!--Содержание операции. Обязательно к заполнению:-->
-                     <mid:Description>Услуги оказаны в полном объеме</mid:Description>                     
-                  </mid:TransferData>
-               </mid:TransferArea>
-            </mid:Model>
-            <mid:Options>
-              <!--Необходимо заполнить отправителя и получателя для генерации полей ИдОтпр и ИдФайл:-->
-              <mid:RecipientBoxId>5df37aed77014174a399bcdc16b15ad2@synerdocs.ru</mid:RecipientBoxId>
-       	    <mid:SenderBoxId>730b6c5f92f74673a6431003780b822a@synerdocs.ru</mid:SenderBoxId>                   
-               <mid:ValidateContent>true</mid:ValidateContent>
-            </mid:Options>
-         </syn:request>
-      </syn:GenerateGeneralTransferSellerV2>
-   </soapenv:Body>
+	<soapenv:Header/>
+	<soapenv:Body>
+		<syn:GenerateGeneralTransferSellerV2>
+			<syn:credentials>
+				<mid:AuthToken>d9665375-9c2e-4a23-85cd-dbc4a74bf303</mid:AuthToken>
+			</syn:credentials>
+			<syn:request>
+				<mid:Model>
+					<mid:Buyers>
+						<mid:Contragent>
+							<mid:Inn>1123291976</mid:Inn>
+							<mid:Kpp>182244157</mid:Kpp>
+							<mid:OrganizationName>Публичное Акционерное Общество "Ботинок"</mid:OrganizationName>
+							<mid:Address>
+								<!--Указываем тип адреса - Адрес в РФ-->
+								<mid:AddressLocationType>
+									<mid:Code>0</mid:Code>
+								</mid:AddressLocationType>
+								<mid:PostalCode>630001</mid:PostalCode>
+								<!--При указании адреса код региона - обязательно к заполнению-->
+								<mid:RegionCode>54</mid:RegionCode>
+								<mid:Street>Красный проспект</mid:Street>
+							</mid:Address>
+							<mid:OrganizationType>
+								<!--Тип организации, 1- ЮЛ -->
+								<mid:Code>1</mid:Code>
+							</mid:OrganizationType>
+						</mid:Contragent>
+					</mid:Buyers>
+					<!--Заполнение ГО и ГП, если есть необходимость -->
+					<mid:Consignees/>
+					<mid:Consignors/>
+					<mid:CreatedDate>2020-02-25T10:46:47</mid:CreatedDate>
+					<!--Валюта в документе - обязательное поле-->
+					<mid:Currency>
+						<mid:Currency>
+							<mid:Code>643</mid:Code>
+						</mid:Currency>
+					</mid:Currency>
+					<!--Составитель документа - обязательное поле-->
+					<mid:Drafter>
+						<mid:OrganizationName>ПАО "Коньки"</mid:OrganizationName>
+					</mid:Drafter>
+					<!--Функция УПД. 1 - СЧФДОП-->
+					<mid:ExecutedFunction>
+						<mid:Code>1</mid:Code>
+					</mid:ExecutedFunction>
+					<mid:GeneralTransferArea>
+						<mid:Items>
+							<mid:GeneralTransferItemV2>
+								<mid:GrossAmount>1200</mid:GrossAmount>
+								<mid:NetAmount>1000</mid:NetAmount>
+								<mid:Price>100</mid:Price>
+								<mid:Quantity>10</mid:Quantity>
+								<mid:UnitOfMeasure>
+									<mid:Code>796</mid:Code>
+								</mid:UnitOfMeasure>
+								<mid:VatAmount>
+									<mid:Amount>200</mid:Amount>
+									<mid:VatAmountType>
+										<mid:Code>1</mid:Code>
+									</mid:VatAmountType>
+								</mid:VatAmount>
+								<!--Налоговая ставка 3 - 20%-->
+								<mid:VatRate>
+									<mid:Code>3</mid:Code>
+								</mid:VatRate>
+								<mid:Name>Услуги по перевозке груза из Республика Мордовия, г Рузаевка, ул Заводская 1-я в Самарская область, г Похвистнево, ул Кооперативная, заказ №27701</mid:Name>
+								<mid:Number>1</mid:Number>
+							</mid:GeneralTransferItemV2>
+						</mid:Items>
+						<mid:Total>
+							<!--Всего по документу-->
+							<mid:GrossAmount>1200</mid:GrossAmount>
+							<mid:NetAmount>1000</mid:NetAmount>
+							<mid:VatAmount>
+								<mid:Amount>200</mid:Amount>
+								<mid:VatAmountType>
+									<mid:Code>1</mid:Code>
+								</mid:VatAmountType>
+							</mid:VatAmount>
+							<mid:Quantity>10</mid:Quantity>
+						</mid:Total>
+					</mid:GeneralTransferArea>
+					<mid:Sellers>
+						<mid:Contragent>
+							<mid:Inn>1535027572</mid:Inn>
+							<mid:Kpp>843301745</mid:Kpp>
+							<mid:OrganizationName>Публичное акционерное общество "Коньки"</mid:OrganizationName>
+							<mid:OrganizationType>
+								<mid:Code>1</mid:Code>
+							</mid:OrganizationType>
+							<mid:ShortName>ПАО "Коньки"</mid:ShortName>
+						</mid:Contragent>
+					</mid:Sellers>
+					<!--Дата и номер документа-->
+					<mid:ShortInfo>
+						<mid:Date>2020-02-25T10:46:47</mid:Date>
+						<mid:Number>123</mid:Number>
+					</mid:ShortInfo>
+					<!-- Заполнение подписанта - обязательный узел в УПД -->
+					<mid:Signers>
+						<mid:Signer>
+							<mid:AuthorityArea>
+								<mid:Code>1</mid:Code>
+							</mid:AuthorityArea>
+							<mid:AuthorityBase>Согласно доверенности</mid:AuthorityBase>
+							<mid:FullName>
+								<mid:FirstName>Подписантов</mid:FirstName>
+								<mid:LastName>Подписант</mid:LastName>
+							</mid:FullName>
+							<mid:Inn>1535027572</mid:Inn>
+							<mid:OrganizationName>ПАО Коньки</mid:OrganizationName>
+							<mid:OrganizationType>
+								<mid:Code>1</mid:Code>
+							</mid:OrganizationType>
+							<mid:Position>Директор</mid:Position>
+							<mid:SignerType>
+								<mid:Code>1</mid:Code>
+							</mid:SignerType>
+						</mid:Signer>
+					</mid:Signers>
+					<mid:TransferArea>
+						<!--Необходимо заполнять "Содержание операции" и "Основание отгрузки товаров..." согласно 820 приказу -->
+						<mid:BasisDocuments>
+							<mid:BasisDocument>
+								<mid:Name>Без документа-основания</mid:Name>
+								<!--Если документ-основание есть, то необходимо заполнить в том числе дату документа-->
+							</mid:BasisDocument>
+						</mid:BasisDocuments>
+						<mid:TransferData>
+							<!--Содержание операции. Обязательно к заполнению:-->
+							<mid:Description>Услуги оказаны в полном объеме</mid:Description>
+						</mid:TransferData>
+					</mid:TransferArea>
+				</mid:Model>
+				<mid:Options>
+					<!--Необходимо заполнить отправителя и получателя для генерации полей ИдОтпр и ИдФайл:-->
+					<mid:RecipientBoxId>5df37aed77014174a399bcdc16b15ad2@synerdocs.ru</mid:RecipientBoxId>
+					<mid:SenderBoxId>730b6c5f92f74673a6431003780b822a@synerdocs.ru</mid:SenderBoxId>
+					<mid:ValidateContent>true</mid:ValidateContent>
+				</mid:Options>
+			</syn:request>
+		</syn:GenerateGeneralTransferSellerV2>
+	</soapenv:Body>
 </soapenv:Envelope>
 ```
 
