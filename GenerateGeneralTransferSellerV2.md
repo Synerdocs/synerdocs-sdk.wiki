@@ -15,39 +15,39 @@
                      <mid:Inn>1123291976</mid:Inn>
                      <mid:Kpp>182244157</mid:Kpp>
                      <mid:OrganizationName>Публичное Акционерное Общество "Ботинок"</mid:OrganizationName>           
-                     <mid:Address>
+                     <mid:Address>                     
+                        <!--Указываем тип адреса - Адрес в РФ-->
                         <mid:AddressLocationType>
-                           <mid:Code>0</mid:Code>
-						<!--Указываем тип адреса - Адрес в РФ-->
+                           <mid:Code>0</mid:Code>						
                         </mid:AddressLocationType>
                         <mid:PostalCode>630001</mid:PostalCode>
-                        <mid:RegionCode>54</mid:RegionCode>           
                         <!--При указании адреса код региона - обязательно к заполнению-->
+                        <mid:RegionCode>54</mid:RegionCode>                        
                         <mid:Street>Красный проспект</mid:Street>
-                     </mid:Address>
-                     <mid:OrganizationType>
-                        <mid:Code>1</mid:Code>
+                     </mid:Address>                     
+                     <mid:OrganizationType>                     
                         <!--Тип организации, 1- ЮЛ -->
+                        <mid:Code>1</mid:Code>                        
                      </mid:OrganizationType>
                   </mid:Contragent>
                </mid:Buyers>
+			<!--Заполнение ГО и ГП, если есть необходимость -->
 			<mid:Consignees/>        		
          	     <mid:Consignors/>        		
-        		<!--Заполнение ГО и ГП, если есть необходимость -->
                <mid:CreatedDate>2020-02-25T10:46:47</mid:CreatedDate>
-               <mid:Currency>
+               <!--Валюта в документе - обязательное поле-->
+               <mid:Currency>               
                   <mid:Currency>            
-                     <mid:Code>643</mid:Code>
-					 <!--Валюта в документе - обязательное поле-->
+                     <mid:Code>643</mid:Code>					 
                   </mid:Currency>
                </mid:Currency>
+               <!--Составитель документа - обязательное поле-->
                <mid:Drafter>
-                  <mid:OrganizationName>ПАО "Коньки"</mid:OrganizationName>
-                  <!--Составитель документа - обязательное поле-->          
+                  <mid:OrganizationName>ПАО "Коньки"</mid:OrganizationName>                            
                </mid:Drafter>
+               <!--Функция УПД. 1 - СЧФДОП-->
                <mid:ExecutedFunction>
-                  <mid:Code>1</mid:Code>
-				  <!--Функция УПД. 1 - СЧФДОП-->
+                  <mid:Code>1</mid:Code>				  
                </mid:ExecutedFunction>            
                <mid:GeneralTransferArea>
                   <mid:Items>
@@ -65,9 +65,9 @@
                               <mid:Code>1</mid:Code>
                            </mid:VatAmountType>
                         </mid:VatAmount>
+                        <!--Налоговая ставка 3 - 20%-->
                         <mid:VatRate>
-                           <mid:Code>3</mid:Code>
-                           <!--Налоговая ставка 3 - 20%-->
+                           <mid:Code>3</mid:Code>                           
                         </mid:VatRate>
                         <mid:Name>Услуги по перевозке груза из Республика Мордовия, г Рузаевка, ул Заводская 1-я в Самарская область, г Похвистнево, ул Кооперативная, заказ №27701</mid:Name>
                         <mid:Number>1</mid:Number>
@@ -97,11 +97,12 @@
                      <mid:ShortName>ПАО "Коньки"</mid:ShortName>
                   </mid:Contragent>
                </mid:Sellers>
+               <!--Дата и номер документа-->
                <mid:ShortInfo>
                   <mid:Date>2020-02-25T10:46:47</mid:Date>
-                  <mid:Number>123</mid:Number>
-    	             <!--Дата и номер документа-->
+                  <mid:Number>123</mid:Number>    	             
                </mid:ShortInfo>
+               <!-- Заполнение подписанта - обязательный узел в УПД -->
                <mid:Signers>
                   <mid:Signer>
                      <mid:AuthorityArea>
@@ -120,8 +121,7 @@
                      <mid:Position>Директор</mid:Position>
                      <mid:SignerType>
                         <mid:Code>1</mid:Code>
-                     </mid:SignerType>
-                      <!-- Заполнение подписанта - обязательный узел в УПД -->
+                     </mid:SignerType>                      
                   </mid:Signer>
                </mid:Signers>
     			<mid:TransferArea>
@@ -129,20 +129,20 @@
                   <mid:BasisDocuments>
                      <mid:BasisDocument>
                         <mid:Name>Без документа-основания</mid:Name>
-                        <!--Если документ-основание есть, то необходимо заполнить в том числе дату документа-->
+                        <!--Если документ-основание есть, то необходимо заполнить в том числе дату документа-->                        
                      </mid:BasisDocument>
-                  </mid:BasisDocuments>
+                  </mid:BasisDocuments>                  
                   <mid:TransferData>
-                     <mid:Description>Услуги оказаны в полном объеме</mid:Description>
                      <!--Содержание операции. Обязательно к заполнению:-->
+                     <mid:Description>Услуги оказаны в полном объеме</mid:Description>                     
                   </mid:TransferData>
                </mid:TransferArea>
             </mid:Model>
             <mid:Options>
-              <mid:RecipientBoxId>5df37aed77014174a399bcdc16b15ad2@synerdocs.ru</mid:RecipientBoxId>
-       	    <mid:SenderBoxId>730b6c5f92f74673a6431003780b822a@synerdocs.ru</mid:SenderBoxId>     
               <!--Необходимо заполнить отправителя и получателя для генерации полей ИдОтпр и ИдФайл:-->
-               <mid:ValidateContent>1</mid:ValidateContent>
+              <mid:RecipientBoxId>5df37aed77014174a399bcdc16b15ad2@synerdocs.ru</mid:RecipientBoxId>
+       	    <mid:SenderBoxId>730b6c5f92f74673a6431003780b822a@synerdocs.ru</mid:SenderBoxId>                   
+               <mid:ValidateContent>true</mid:ValidateContent>
             </mid:Options>
          </syn:request>
       </syn:GenerateGeneralTransferSellerV2>
