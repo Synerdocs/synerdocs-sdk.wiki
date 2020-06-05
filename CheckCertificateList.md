@@ -9,7 +9,9 @@
             <!--Отпечатки сертификатов для проверки-->
             <arr:string>A04A68C836145F3FD5CA67AF95DD240C995C2ABE</arr:string>
             <arr:string>9DF2B50C0C9A12A129AF3632A6D7128762B5A985</arr:string>
-            <arr:string>AB40BC33CC01F808674903F3AFC8CBAAD54019D7</arr:string>            
+            <arr:string>AB40BC33CC01F808674903F3AFC8CBAAD54019D7</arr:string>
+            <!--Сертификат с этим отпечатком не загружен в сервис, поэтому в ответе его не будет-->
+            <arr:string>‎2333116F7999C783963A756F5C6B4B74DD815660</arr:string>
          </syn:thumbprints>
       </syn:CheckCertificateList>
    </soapenv:Body>
@@ -33,7 +35,7 @@
                <a:CloudAbonentId>5305f2d6-2485-4f7b-a6fc-9b88638b092f</a:CloudAbonentId>
                <!--Облачный сертификат, который работает по технологии myDSS-->
                <a:CryptoProviderType>KalugaDss</a:CryptoProviderType>
-               <a:IsCloud>false</a:IsCloud>
+               <a:IsCloud>true</a:IsCloud>
                <a:Thumbprint>A04A68C836145F3FD5CA67AF95DD240C995C2ABE</a:Thumbprint>
             </a:CertificateCheckInfo>
             <a:CertificateCheckInfo>
