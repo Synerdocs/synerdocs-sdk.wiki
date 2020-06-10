@@ -1,3 +1,5 @@
 [[GetSignatureProcessingState_Processing|GetSignatureProcessingState_Processing]]
 
-[[GetSignatureProcessingState_Processed_Unconfirmed|GetSignatureProcessingState_Processed_Unconfirmed]]
+[[GetSignatureProcessingState_Processed_Success|GetSignatureProcessingState_Processed_Success]]
+
+[[GetSignatureProcessingState_Processed_Error|GetSignatureProcessingState_Processed_Error]]
