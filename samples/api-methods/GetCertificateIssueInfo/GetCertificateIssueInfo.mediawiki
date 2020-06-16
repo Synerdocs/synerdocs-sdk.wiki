@@ -1,2 +1,3 @@
 * [[GetCertificateIssueInfo_Issued]]
 * [[GetCertificateIssueInfo_IssuedButUserNotCreated]]
+* [[GetCertificateIssueInfo_WithQRcode]]
