@@ -40,6 +40,7 @@
 					<a:ValidFrom>2018-02-08T15:11:28Z</a:ValidFrom>
 					<a:ValidTo>2019-02-08T15:11:28Z</a:ValidTo>
 				</a:Certificate>
+				<a:CertificateQrCode i:nil="true"/>
 				<a:Request i:nil="true"/>
 				<a:RequestFile i:nil="true"/>
 			</GetCertificateIssueInfoResult>
