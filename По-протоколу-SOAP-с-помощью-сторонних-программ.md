@@ -1,3 +1,7 @@
+## Содержание
+- [Авторизация в сервисе по логину и паролю](#авторизация-в-сервисе-по-логину-и-паролю)
+- [Сохранение архива документооборота по документу на диск](#сохранение-архива-документооборота-по-документу-на-диск)
+
 ### Авторизация в сервисе по логину и паролю
 Метод: **Authenticate** \
 В полях "_syn:login_" и "_syn:password_" указываем свои личные логин и пароль в сервисе Synerdocs.
@@ -194,7 +198,7 @@
 В поле "_a:Total_" указано общее количество документов, найденных по указанным параметрам фильтрации без учета параметров "_First_" и "_Max_". \
 Ссылка на документацию в справочной системе: https://club.directum.ru/webhelp/synerdocs/index.html?om_getdocumententries_poluchit_spisok_vhozhdenii_dokumentov.htm
 
-В запросе можно указать и другие параметры фильтрации, аналогично параметрам "_First_" и "_Max_".
+В запросе можно указать и другие параметры фильтрации, аналогично параметрам "_First_" и "_Max_". \
 Подробнее вы можете прочитать про них по ссылке: https://club.directum.ru/webhelp/synerdocs/index.html?om_documentlistoptions_parametry_formirovaniia_spiska_dokumentov.htm
 
 ### Сложный запрос с фильтрацией на получение списка входящих документов
@@ -227,3 +231,148 @@
 </soapenv:Envelope>
 ```
 Ответ аналогичен предыдущему пункту.
+
+### Получение списка исходящих документов
+Метод: **GetDocumentEntries** \
+Аналогично предыдущему шагу, но тут указываем поле "_mid:BoxFrom_".
+> Запрос
+```xml
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:syn="http://synerdocs.ru"
+   xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel"
+   xmlns:arr="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <syn:GetDocumentEntries>
+         <syn:authToken>36739f2b-acbd-47cf-addc-9970aa22e04d</syn:authToken>
+         <syn:options>
+            <mid:BoxFrom>723ef57206ff4cae837c5f0c856d56b8@synerdocs.ru</mid:BoxFrom>
+            <mid:First>0</mid:First>
+            <mid:Max>100</mid:Max>
+         </syn:options>
+      </syn:GetDocumentEntries>
+   </soapenv:Body>
+</soapenv:Envelope>
+```
+> Ответ
+```xml
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+   <s:Body>
+      <GetDocumentEntriesResponse xmlns="http://synerdocs.ru">
+         <GetDocumentEntriesResult xmlns:a="http://schemas.datacontract.org/2004/07/Midway.ObjectModel"
+            xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+            <a:Items>
+               <a:DocumentEntryItem>
+                  <!--......-->
+               </a:DocumentEntryItem>
+               <a:DocumentEntryItem>
+                  <!--......-->
+               </a:DocumentEntryItem>
+               <a:DocumentEntryItem>
+                  <!--......-->
+               </a:DocumentEntryItem>
+            </a:Items>
+            <a:Total>3</a:Total>
+         </GetDocumentEntriesResult>
+      </GetDocumentEntriesResponse>
+   </s:Body>
+</s:Envelope>
+```
+Ссылка на документацию в справочной системе: https://club.directum.ru/webhelp/synerdocs/index.html?om_getdocumententries_poluchit_spisok_vhozhdenii_dokumentov.htm
+
+### Получение архива ДО по конкретному документу без информационных квитанций
+Метод: **DownloadDocumentFlowArchiveWithoutInformationReceipt** \
+Выполняем этот этап для всех документов, полученных на двух предыдущих этапах. \
+Указываем поля: токен авторизации "_syn:authToken_", внутренний адрес электронной почты организации "_syn:boxId_" и идентификатор документа "_syn:documentId_".
+> Запрос
+```xml
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:syn="http://synerdocs.ru">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <syn:DownloadDocumentFlowArchiveWithoutInformationReceipt>
+         <syn:authToken>36739f2b-acbd-47cf-addc-9970aa22e04d</syn:authToken>
+         <syn:boxId>723ef57206ff4cae837c5f0c856d56b8@synerdocs.ru</syn:boxId>
+         <syn:documentId>d0faa4be-39ce-4059-8424-ddd236770f52</syn:documentId>
+      </syn:DownloadDocumentFlowArchiveWithoutInformationReceipt>
+   </soapenv:Body>
+</soapenv:Envelope>
+```
+> Ответ
+```xml
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+   <s:Body>
+      <DownloadDocumentFlowArchiveWithoutInformationReceiptResponse xmlns="http://synerdocs.ru">
+         <DownloadDocumentFlowArchiveWithoutInformationReceiptResult xmlns:a="http://schemas.datacontract.org/2004/07/Midway.ObjectModel"
+            xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+            <a:Content>UEsDBBQAAAAIAJ ...... APwQEAAAA</a:Content>
+            <a:Name>Документооборот документа Cчет-фактура № 820 СЧФ от 01.02.2003.zip</a:Name>
+         </DownloadDocumentFlowArchiveWithoutInformationReceiptResult>
+      </DownloadDocumentFlowArchiveWithoutInformationReceiptResponse>
+   </s:Body>
+</s:Envelope>
+```
+В ответе содержится контент архива документооборота "_a:Content_", закодированный в кодировке _Base64_, и имя файла архива "_a:Name_". \
+Ссылка на документацию в справочной системе: https://club.directum.ru/webhelp/synerdocs/index.html?om_downloaddocumentflowarchive_poluchit_arhiv_s_failami_tcepochki_dokumentooborota.htm
+
+### Получение архива ДО по конкретному документу с информационными квитанциями
+Метод: **DownloadDocumentFlowArchive** \
+Выполняем этот этап для всех документов, полученных на двух предыдущих этапах. \
+Указываем поля: токен авторизации "_syn:authToken_", внутренний адрес электронной почты организации "_syn:boxId_" и идентификатор документа "_syn:documentId_".
+> Запрос
+```xml
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+   xmlns:syn="http://synerdocs.ru">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <syn:DownloadDocumentFlowArchive>
+         <syn:authToken>36739f2b-acbd-47cf-addc-9970aa22e04d</syn:authToken>
+         <syn:boxId>723ef57206ff4cae837c5f0c856d56b8@synerdocs.ru</syn:boxId>
+         <syn:documentId>d0faa4be-39ce-4059-8424-ddd236770f52</syn:documentId>
+      </syn:DownloadDocumentFlowArchive>
+   </soapenv:Body>
+</soapenv:Envelope>
+```
+> Ответ
+```xml
+<s:Envelope xmlns:s="http://schemas.xmlsoap.org/soap/envelope/">
+   <s:Body>
+      <DownloadDocumentFlowArchiveResponse xmlns="http://synerdocs.ru">
+         <DownloadDocumentFlowArchiveResult xmlns:a="http://schemas.datacontract.org/2004/07/Midway.ObjectModel"
+            xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+            <a:Content>UEsDBBQAAAAIAJ ...... APwQEAAAA</a:Content>
+            <a:Name>Документооборот документа Cчет-фактура № 820 СЧФ от 01.02.2003.zip</a:Name>
+         </DownloadDocumentFlowArchiveResult>
+      </DownloadDocumentFlowArchiveResponse>
+   </s:Body>
+</s:Envelope>
+```
+В ответе содержится контент архива документооборота "_a:Content_", закодированный в кодировке _Base64_, и имя файла архива "_a:Name_". \
+Ссылка на документацию в справочной системе: https://club.directum.ru/webhelp/synerdocs/index.html?om_downloaddocumentflowarchive_poluchit_arhiv_s_failami_tcepochki_dokumentooborota.htm
+
+Выгрузка документа с информационной квитанцией занимает примерно на 15% больше времени, чем без нее, что может быть значительно при большом количестве выгружаемых документов. \
+Вы можете сами решить, нужна ли она вам, ознакомившись с содержанием информационной квитанции в нашей справочной системе: https://club.directum.ru/webhelp/synerdocs/index.html?rp_informazionnaya_kvitanzia.htm
+
+### Сохранение архива документооборота по документу на диск
+Метод: отсутствует \
+Завершающий этап, на котором контент раскодируется и сохраняется на диск в виде файла с расширением zip. \
+Можно использовать как приведенные скрипты на одном из языков программирования, так и сторонние онлайн-сервисы, такие как https://emn178.github.io/online-tools/base64_decode_file.html \
+У вас процесс может быть построен по-другому.
+> C#
+```C#
+var path = @"C:\archive\Документооборот документа Cчет-фактура № 820 СЧФ от 01.02.2003.zip";
+var content = @"UEsDBBQAAAAIAJ ...... APwQEAAAA";
+File.WriteAllBytes(path, Convert.FromBase64String(content));
+```
+> PowerShell
+```powershell
+$path = "C:\archive\Документооборот документа Cчет-фактура № 820 СЧФ от 01.02.2003.zip"
+$content = "UEsDBBQAAAAIAJ ...... APwQEAAAA"
+[System.IO.File]::WriteAllBytes($path, [System.Convert]::FromBase64String($content));
+```
+> Bash
+```bash
+echo "UEsDBBQAAAAIAJ ...... APwQEAAAA" | base64 --decode > "Документооборот документа Cчет-фактура № 820 СЧФ от 01.02.2003.zip"
+```
+
+Внутри этого zip-архива содержатся основной документ, подписи к нему, его печатная форма в pdf-формате, служебные документы и, опционально, информационные квитанции.
