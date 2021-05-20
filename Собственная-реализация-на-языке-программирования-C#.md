@@ -107,3 +107,4 @@ namespace Samples.DownloadDocumentFlowArchive
     }
 }
 ```
+Больше примеров можно посмотреть здесь: https://github.com/Synerdocs/synerdocs-sdk/tree/master/SDK/Samples
